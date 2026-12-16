@@ -1,0 +1,1780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dareline's personal website">
+<title>Home | Dareline's Personal Space</title>
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --paper:#f7f2ec;
+    --cream:#fffdf9;
+    --sand:#e8ddd2;
+    --taupe:#b9a89a;
+    --brown:#59483e;
+    --ink:#292521;
+    --muted:#796e65;
+    --line:#ded3c9;
+    --accent:#80695b;
+    --shadow:0 14px 40px rgba(65,48,37,.09);
+}
+
+*{box-sizing:border-box;}
+
+html{scroll-behavior:smooth;}
+
+body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'DM Sans',Arial,sans-serif;
+    font-size:15px;
+    line-height:1.7;
+}
+
+img{max-width:100%;display:block;}
+a{color:inherit;}
+
+/* NAVIGATION */
+
+.site-nav{
+    min-height:72px;
+    padding:12px clamp(18px,5vw,76px);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:24px;
+    background:rgba(255,253,249,.96);
+    position:sticky;
+    top:0;
+    z-index:50;
+    border-bottom:1px solid rgba(89,72,62,.12);
+    backdrop-filter:blur(12px);
+}
+
+.brand{
+    font-family:'Playfair Display',Georgia,serif;
+    font-size:21px;
+    line-height:1.05;
+    text-decoration:none;
+    color:var(--brown);
+    white-space:nowrap;
+}
+
+.brand span{display:block;font-size:17px;}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:clamp(12px,2.4vw,32px);
+}
+
+.nav-links a{
+    text-decoration:none;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:1.1px;
+    color:#62574f;
+    padding:8px 0;
+    border-bottom:1px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+    border-color:var(--accent);
+    color:var(--accent);
+}
+
+/* GENERAL */
+
+.container{
+    width:min(1120px,88%);
+    margin:auto;
+}
+
+.eyebrow{
+    font-size:10px;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    color:var(--accent);
+    font-weight:700;
+}
+
+.display{
+    font-family:'Playfair Display',Georgia,serif;
+    font-weight:500;
+    letter-spacing:-1.5px;
+    line-height:1.08;
+    color:var(--brown);
+}
+
+h1.display{
+    font-size:clamp(42px,6vw,76px);
+    margin:14px 0 18px;
+}
+
+h2.display{
+    font-size:clamp(30px,4vw,45px);
+    margin:0 0 12px;
+}
+
+h3{
+    font-family:'Playfair Display',Georgia,serif;
+    font-weight:500;
+    color:var(--brown);
+    font-size:23px;
+    margin:0 0 10px;
+}
+
+.lead{
+    font-family:'Playfair Display',Georgia,serif;
+    font-size:19px;
+    color:#69594e;
+    line-height:1.55;
+}
+
+.muted{color:var(--muted);}
+
+.section{padding:clamp(55px,8vw,100px) 0;}
+
+.section-head{
+    display:flex;
+    align-items:end;
+    justify-content:space-between;
+    gap:24px;
+    margin-bottom:32px;
+}
+
+.section-head p{
+    max-width:420px;
+    margin:0;
+    color:var(--muted);
+}
+
+.rule{
+    height:1px;
+    background:var(--line);
+    margin:26px 0;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background:var(--brown);
+    color:#fffdf9;
+    text-decoration:none;
+    padding:12px 20px;
+    font-size:11px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    border:1px solid var(--brown);
+    transition:.25s;
+}
+
+.btn:hover{
+    background:transparent;
+    color:var(--brown);
+}
+
+/* HERO */
+
+.hero{
+    min-height:590px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    background:#e8ddd3;
+}
+
+.hero-copy{
+    padding:clamp(45px,8vw,110px) 8vw clamp(45px,8vw,90px) max(6vw,calc((100vw - 1120px)/2));
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:flex-start;
+}
+
+.hero-copy p{max-width:470px;}
+
+.hero-photo{
+    min-height:590px;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center 28%;
+}
+
+.hero-photo:after{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:linear-gradient(90deg,rgba(232,221,211,.12),transparent 35%);
+}
+
+/* GRIDS AND PANELS */
+
+.grid-2{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:36px;
+}
+
+.grid-3{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:22px;
+}
+
+.panel{
+    background:var(--cream);
+    padding:clamp(22px,4vw,38px);
+    box-shadow:var(--shadow);
+}
+
+.soft{background:#eee5dc;}
+
+/* ABOUT ME */
+
+.about-layout{
+    display:grid;
+    grid-template-columns:.85fr 1.15fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about-image{
+    height:440px;
+    object-fit:cover;
+    width:100%;
+    box-shadow:18px 18px 0 var(--sand);
+}
+
+/* BIODATA */
+
+.biodata-layout{
+    display:grid;
+    grid-template-columns:1.3fr 1.2fr;
+    gap:28px;
+    align-items:stretch;
+}
+
+.biodata-photo-space{
+    width:100%;
+    max-width:none;
+    height:100%;
+    min-height:100%;
+    background:var(--sand);
+    border:1px dashed var(--taupe);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:15px;
+    justify-self:stretch;
+    align-self:stretch;
+    box-sizing:border-box;
+}
+
+.biodata-photo-space img{
+    display:block;
+    width:100%;
+    height:100%;
+    min-height:0;
+    max-height:none;
+    object-fit:cover;
+}
+
+/* BIODATA TABLE */
+
+.facts{
+    width:100%;
+    border-collapse:collapse;
+    table-layout:auto;
+}
+
+.facts td{
+    padding:15px 10px;
+    border-bottom:1px solid var(--line);
+    vertical-align:top;
+    line-height:1.8;
+    color:#000000;
+}
+
+.facts td:first-child{
+    width:30%;
+    font-weight:700;
+    color:#000000;
+    white-space:nowrap;
+}
+
+.facts td:last-child{width:70%;}
+
+.facts .full-name{
+    white-space:nowrap;
+    font-weight:500;
+}
+
+.facts tr:last-child td{border-bottom:none;}
+
+/* MUSIC */
+
+.music-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:22px;
+}
+
+.music-card{
+    display:grid;
+    grid-template-columns:100px minmax(0,1fr);
+    gap:15px;
+    align-items:center;
+    background:var(--cream);
+    padding:18px;
+    box-shadow:var(--shadow);
+    min-width:0;
+}
+
+.music-cover{
+    width:100px;
+    height:120px;
+    object-fit:cover;
+    background:var(--sand);
+}
+
+audio{width:100%;margin-top:12px;}
+
+/* MOVIES */
+
+.movie-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:22px;
+    width:100%;
+    max-width:750px;
+    margin:0 auto;
+}
+
+.movie-card{
+    width:100%;
+    min-width:0;
+    display:flex;
+    flex-direction:column;
+    background:var(--cream);
+    box-shadow:var(--shadow);
+    overflow:hidden;
+}
+
+.movie-card img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+}
+
+.movie-card .card-copy{
+    padding:22px;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.movie-card .btn{margin-top:auto;}
+
+/* IMAGE CARDS */
+
+.image-card{
+    background:var(--cream);
+    box-shadow:var(--shadow);
+    overflow:hidden;
+    position:relative;
+    text-decoration:none;
+}
+
+.image-card img{
+    width:100%;
+    height:270px;
+    object-fit:cover;
+    transition:transform .5s;
+}
+
+.image-card:hover img{transform:scale(1.035);}
+
+.image-card figcaption{
+    padding:12px 14px;
+    font-size:12px;
+    color:var(--muted);
+}
+
+.mini-link{
+    font-size:11px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    color:var(--accent);
+    font-weight:700;
+    text-decoration:none;
+}
+
+/* WORD SEARCH GAME */
+
+.memory-section{background:var(--paper);}
+
+.wordsearch-panel{
+    background:var(--cream);
+    padding:clamp(22px,4vw,38px);
+    box-shadow:var(--shadow);
+    border:1px solid rgba(185,168,154,.25);
+}
+
+.wordsearch-intro{
+    text-align:center;
+    max-width:650px;
+    margin:0 auto 28px;
+}
+
+.wordsearch-intro p{
+    color:#000;
+    margin:8px 0 0;
+}
+
+.wordsearch-content{
+    display:grid;
+    grid-template-columns:minmax(0,1.5fr) minmax(200px,.8fr);
+    gap:28px;
+    align-items:start;
+    max-width:850px;
+    margin:auto;
+}
+
+.wordsearch-grid{
+    display:grid;
+    grid-template-columns:repeat(10,minmax(0,1fr));
+    gap:5px;
+    width:100%;
+    max-width:520px;
+    margin:auto;
+    padding:12px;
+    background:#eee5dc;
+    border:1px solid var(--line);
+    border-radius:8px;
+}
+
+.letter-cell{
+    aspect-ratio:1/1;
+    min-width:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--cream);
+    border:1px solid #ded3c9;
+    border-radius:4px;
+    font-family:'DM Sans',Arial,sans-serif;
+    font-size:clamp(11px,2vw,17px);
+    font-weight:700;
+    color:#000;
+    cursor:pointer;
+    padding:0;
+    transition:background .2s,border .2s;
+}
+
+.letter-cell:hover{
+    background:#e8ddd2;
+    border-color:var(--brown);
+}
+
+.letter-cell.selected{
+    background:#c5ad9b;
+    border:2px solid var(--brown);
+    color:#000;
+}
+
+.letter-cell.found{
+    background:#a8b49a;
+    border:2px solid #71805f;
+    color:#000;
+    cursor:default;
+}
+
+.wordsearch-side{
+    background:#f1e9e1;
+    border:1px solid var(--line);
+    padding:22px;
+    border-radius:8px;
+}
+
+.wordsearch-side h3{
+    font-size:22px;
+    margin-bottom:8px;
+}
+
+.wordsearch-side p{
+    font-size:13px;
+    margin:0 0 16px;
+}
+
+.word-list{
+    list-style:none;
+    padding:0;
+    margin:0;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+}
+
+.word-list li{
+    padding:8px 9px;
+    background:var(--cream);
+    border:1px solid var(--line);
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:1px;
+    text-align:center;
+    color:#000;
+    border-radius:4px;
+}
+
+.word-list li.found-word{
+    background:#dce3d4;
+    text-decoration:line-through;
+    color:#000;
+    border-color:#a8b49a;
+}
+
+.wordsearch-stats{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+    margin:18px 0;
+}
+
+.wordsearch-stat{
+    background:var(--cream);
+    border:1px solid var(--line);
+    padding:10px;
+    text-align:center;
+}
+
+.wordsearch-stat strong{
+    display:block;
+    font-family:'Playfair Display',Georgia,serif;
+    font-size:24px;
+    color:#000;
+}
+
+.wordsearch-stat span{
+    font-size:9px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    font-weight:700;
+    color:#000;
+}
+
+.wordsearch-message{
+    text-align:center;
+    min-height:30px;
+    margin:22px 0 14px;
+    font-family:'Playfair Display',Georgia,serif;
+    font-size:18px;
+    color:#000;
+}
+
+.wordsearch-actions{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.wordsearch-button{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:12px 22px;
+    background:var(--brown);
+    color:#fff;
+    border:1px solid var(--brown);
+    font-family:'DM Sans',Arial,sans-serif;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:1px;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.wordsearch-button:hover{
+    background:transparent;
+    color:#000;
+}
+
+.wordsearch-hint{
+    text-align:center;
+    font-size:11px;
+    color:#000;
+    margin:18px 0 0;
+}
+
+/* FOOTER */
+
+.site-footer{
+    background:#dfd4ca;
+    color:#000;
+    padding:35px 6%;
+    text-align:center;
+}
+
+.site-footer .brand{font-size:22px;}
+
+.footer-links{
+    display:flex;
+    justify-content:center;
+    gap:22px;
+    flex-wrap:wrap;
+    margin:18px 0;
+}
+
+.footer-links a{
+    text-decoration:none;
+    font-size:11px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+}
+
+.site-footer p{margin:8px 0;}
+
+.footer-ownership{
+    font-size:12px;
+    line-height:1.7;
+    max-width:600px;
+    margin:15px auto 0 !important;
+}
+
+.footer-updated{
+    font-size:11px;
+    margin-top:8px !important;
+}
+
+/* PAGE NAVIGATION */
+
+.page-navigation{
+    width:min(1120px,88%);
+    margin:0 auto;
+    padding:0 0 45px;
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+}
+
+.page-nav-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:12px 24px;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:1px;
+    transition:.25s;
+}
+
+.next-btn{
+    background:var(--brown);
+    color:var(--cream);
+    border:1px solid var(--brown);
+}
+
+.next-btn:hover{
+    background:transparent;
+    color:#000;
+}
+
+/* BACK TO TOP */
+
+.back-top{
+    position:fixed;
+    right:22px;
+    bottom:22px;
+    width:42px;
+    height:42px;
+    background:var(--brown);
+    color:white;
+    text-decoration:none;
+    display:grid;
+    place-items:center;
+    border-radius:50%;
+    box-shadow:var(--shadow);
+    z-index:20;
+}
+
+/* ALL FONT COLOURS TO BLACK */
+
+body,
+body p,
+body td,
+body th,
+body label,
+body figcaption,
+body .muted,
+body .eyebrow,
+body .lead,
+body .display,
+body h1,
+body h2,
+body h3,
+body .brand,
+body .nav-links a,
+body .section-head p,
+body .facts td:first-child,
+body .biodata-photo-space,
+body .wordsearch-intro p,
+body .wordsearch-side p,
+body .word-list li,
+body .wordsearch-stat strong,
+body .wordsearch-stat span,
+body .wordsearch-message,
+body .wordsearch-hint,
+body .footer-links a,
+body .site-footer,
+body .site-footer p,
+body .footer-ownership,
+body .footer-updated,
+body .mini-link{
+    color:#000000 !important;
+}
+
+body .btn,
+body .btn span,
+body .wordsearch-button,
+body .next-btn,
+body .back-top{
+    color:#ffffff !important;
+}
+
+body .btn:hover,
+body .btn:hover span,
+body .wordsearch-button:hover,
+body .next-btn:hover{
+    color:#000000 !important;
+}
+
+/* TABLET AND MOBILE */
+
+@media(max-width:760px){
+
+    .site-nav{
+        flex-wrap:wrap;
+        justify-content:space-between;
+        gap:12px;
+        padding:12px 16px;
+    }
+
+    .brand{font-size:18px;}
+    .brand span{font-size:14px;}
+
+    .nav-links{
+        display:flex;
+        width:auto;
+        max-width:66%;
+        flex-wrap:wrap;
+        justify-content:flex-end;
+        gap:4px 13px;
+    }
+
+    .nav-links a{
+        font-size:9px;
+        white-space:nowrap;
+    }
+
+    .hero{grid-template-columns:1fr;}
+
+    .hero-copy{padding:58px 7%;}
+
+    .hero-photo{
+        min-height:430px;
+        height:430px;
+    }
+
+    .about-layout,
+    .grid-2{
+        grid-template-columns:1fr;
+        gap:28px;
+    }
+
+    .grid-3{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+    .section-head{display:block;}
+
+    .section-head p{margin-top:12px;}
+
+    .about-image{height:340px;}
+
+    .biodata-layout{
+        grid-template-columns:1fr;
+        gap:20px;
+        align-items:center;
+    }
+
+    .biodata-photo-space{
+        width:100%;
+        max-width:320px;
+        height:400px;
+        min-height:400px;
+        margin:auto;
+        justify-self:center;
+        align-self:center;
+    }
+
+    .music-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+    .movie-grid{
+        grid-template-columns:1fr;
+        max-width:750px;
+    }
+
+    .wordsearch-content{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .wordsearch-grid{max-width:500px;}
+
+    .wordsearch-side{
+        max-width:500px;
+        width:100%;
+        margin:auto;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media(max-width:460px){
+
+    .grid-3{grid-template-columns:1fr;}
+
+    .hero-photo{
+        height:360px;
+        min-height:360px;
+    }
+
+    .music-grid{
+        grid-template-columns:1fr;
+    }
+
+    .music-grid .music-card{
+        grid-template-columns:100px minmax(0,1fr);
+    }
+
+    .movie-grid{
+        grid-template-columns:1fr;
+        width:100%;
+    }
+
+    .movie-grid .movie-card img{
+        height:320px;
+    }
+
+    .facts td{
+        padding:10px 4px;
+        font-size:13px;
+    }
+
+    .facts .full-name{
+        white-space:normal;
+        overflow-wrap:normal;
+        font-size:12px;
+    }
+
+    .wordsearch-grid{
+        gap:3px;
+        padding:7px;
+    }
+
+    .letter-cell{font-size:12px;}
+
+    .wordsearch-side{padding:16px;}
+}
+</style>
+</head>
+
+<body id="top">
+
+<header class="site-nav">
+
+<a class="brand" href="HOMEPAGE.HTML">
+Dareline's
+<span>Personal Space</span>
+</a>
+
+<nav class="nav-links">
+<a href="HOMEPAGE.HTML" class="active">HOME</a>
+<a href="EDUCATION.HTML">EDUCATION</a>
+<a href="FAMILY.HTML">FAMILY</a>
+<a href="CONTACT.HTML">CONTACT ME</a>
+</nav>
+
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-copy">
+
+<div class="eyebrow">
+A PERSONAL WEBSITE · EST. 2026
+</div>
+
+<h1 class="display">
+Welcome to<br>
+Dareline's<br>
+Personal Space.
+</h1>
+
+<p class="lead">
+A little corner of the internet to share my story,
+the people I love and the moments that matter.
+</p>
+
+<p class="muted">
+Get to know me through my interests, experiences,
+education and memories.
+</p>
+
+<a class="btn" href="#about">
+EXPLORE MY STORY <span>→</span>
+</a>
+
+</div>
+
+<div class="hero-photo">
+<img src="images/home-hero.jpg" alt="Homepage main picture">
+</div>
+
+</section>
+
+<!-- ABOUT ME SECTION -->
+
+<section class="section" id="about">
+
+<div class="container about-layout">
+
+<div>
+<img class="about-image"
+src="images/about-me.jpg"
+alt="About me picture">
+</div>
+
+<div>
+
+<div class="eyebrow">
+01 / THE PERSON BEHIND THE PAGE
+</div>
+
+<h2 class="display">A little about me</h2>
+
+<p class="lead">Hello, I'm Dareline.</p>
+
+<p>
+Welcome to my personal space. This website is a collection
+of the things that make me who I am — my background,
+the people who support me, the places I have visited
+and the experiences that continue to shape me.
+</p>
+
+<p>
+Use the pages above to explore different parts of my life.
+I hope you enjoy looking around.
+</p>
+
+<a class="mini-link" href="EDUCATION.HTML">
+DISCOVER MY JOURNEY →
+</a>
+
+</div>
+</div>
+</section>
+
+<!-- BIODATA SECTION -->
+
+<section class="section soft">
+
+<div class="container">
+
+<div class="section-head">
+
+<div>
+<div class="eyebrow">A FEW DETAILS</div>
+<h2 class="display">My biodata</h2>
+</div>
+
+<p>
+A quick introduction to get to know me better.
+</p>
+
+</div>
+
+<div class="biodata-layout">
+
+<div class="panel">
+
+<table class="facts">
+
+<tr>
+<td>Full name</td>
+<td class="full-name" colspan="2">Dareline Audline Anak Dealision</td>
+</tr>
+
+<tr>
+<td>Nickname</td>
+<td colspan="2">Dareline</td>
+</tr>
+
+<tr>
+<td>Date of birth</td>
+<td colspan="2">18 / 11 / 2005</td>
+</tr>
+
+<tr>
+<td>Hometown</td>
+<td colspan="2">Serian, Sarawak</td>
+</tr>
+
+<tr>
+<td>Course</td>
+<td colspan="2">Diploma in Information Management</td>
+</tr>
+
+<tr>
+<td>Interests</td>
+<td colspan="2">Cooking, Baking, Listening to Music, Movieholic</td>
+</tr>
+
+<tr>
+<td>Personality</td>
+<td colspan="2">
+<strong>A little shy, but friendly.</strong>
+<br>
+I would describe myself as a caring, soft-hearted
+and independent person. I enjoy having my own space,
+spending time with people I love, and appreciating
+the little things in life.
+</td>
+</tr>
+
+</table>
+</div>
+
+<div class="biodata-photo-space">
+
+<img src="images/biodata-photo.jpg"
+     alt="Biodata picture">
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FAVOURITE SONGS SECTION -->
+
+<section class="section">
+
+<div class="container">
+
+<div class="section-head">
+
+<div>
+<div class="eyebrow">ON REPEAT</div>
+<h2 class="display">My Favourite Songs</h2>
+</div>
+
+<p>
+Music is part of my everyday life. Here are three songs that I enjoy listening to.
+</p>
+
+</div>
+
+<div class="music-grid">
+
+<article class="music-card">
+
+<img class="music-cover"
+src="images/music-cover-1.jpg"
+alt="Favourite song 1 cover">
+
+<div>
+<div class="eyebrow">FAVOURITE SONG 01</div>
+<h3>Bermuara</h3>
+<p class="muted">Mahalini &amp; Rizky Febian</p>
+
+<audio controls preload="none">
+<source src="assets/bermuara.mp3" type="audio/mpeg">
+Your browser does not support audio.
+</audio>
+</div>
+
+</article>
+
+<article class="music-card">
+
+<img class="music-cover"
+src="images/music-cover-2.jpg"
+alt="Favourite song 2 cover">
+
+<div>
+<div class="eyebrow">FAVOURITE SONG 02</div>
+<h3>Birds Call Your Name</h3>
+<p class="muted">Nicole Rossi</p>
+
+<audio controls preload="none">
+<source src="assets/song2.mp3" type="audio/mpeg">
+Your browser does not support audio.
+</audio>
+</div>
+
+</article>
+
+<article class="music-card">
+
+<img class="music-cover"
+src="images/music-cover-3.jpg"
+alt="Favourite song 3 cover">
+
+<div>
+<div class="eyebrow">FAVOURITE SONG 03</div>
+<h3>Jatuh Suka</h3>
+<p class="muted">Tulus</p>
+
+<audio controls preload="none">
+<source src="assets/song3.mp3" type="audio/mpeg">
+Your browser does not support audio.
+</audio>
+</div>
+
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- FAVOURITE MOVIES SECTION -->
+
+<section class="section soft">
+
+<div class="container">
+
+<div class="section-head">
+
+<div>
+<div class="eyebrow">OFF-SCREEN FAVOURITES</div>
+<h2 class="display">My Favourite Movie</h2>
+</div>
+
+<p>
+One of my favourite movies. Explore the movie poster and watch its trailer.
+</p>
+
+</div>
+
+<div class="movie-grid">
+
+<article class="movie-card">
+
+<img src="images/movie-poster-1.jpg"
+alt="Disney's Mulan 2020 movie poster">
+
+<div class="card-copy">
+<div class="eyebrow">MY FAVOURITE MOVIE</div>
+<h3>Disney's Mulan (2020)</h3>
+<p class="muted">Action · Adventure · Drama</p>
+
+<a class="btn"
+href="https://youtu.be/KK8FHdFluOQ?si=g0N2myL2JJLAprBJ"
+target="_blank"
+rel="noopener noreferrer">
+WATCH TRAILER →
+</a>
+</div>
+
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- WORD SEARCH GAME -->
+
+<section class="section memory-section" id="word-search">
+
+<div class="container">
+
+<div class="wordsearch-panel">
+
+<div class="wordsearch-intro">
+
+<div class="eyebrow">A LITTLE BRAIN BREAK</div>
+
+<h2 class="display">A Little Word Challenge</h2>
+
+<p>
+Find all the hidden words in the letter grid!
+Test your observation skills and see how many words you can discover.
+</p>
+
+</div>
+
+<div class="wordsearch-content">
+
+<div>
+<div class="wordsearch-grid" id="wordGrid" aria-label="Word search puzzle">
+</div>
+</div>
+
+<div class="wordsearch-side">
+
+<h3>Find These Words</h3>
+
+<p>
+Look carefully and find all 8 hidden words.
+Words can appear horizontally, vertically or diagonally.
+</p>
+
+<ul class="word-list" id="wordList">
+<li data-word="FAMILY">FAMILY</li>
+<li data-word="FRIENDS">FRIENDS</li>
+<li data-word="MUSIC">MUSIC</li>
+<li data-word="TRAVEL">TRAVEL</li>
+<li data-word="EDUCATION">EDUCATION</li>
+<li data-word="HOBBY">HOBBY</li>
+<li data-word="DREAM">DREAM</li>
+<li data-word="MEMORIES">MEMORIES</li>
+</ul>
+
+<div class="wordsearch-stats">
+
+<div class="wordsearch-stat">
+<strong id="wordsFound">0 / 8</strong>
+<span>Words Found</span>
+</div>
+
+<div class="wordsearch-stat">
+<strong id="wordsRemaining">8</strong>
+<span>Remaining</span>
+</div>
+
+</div>
+
+</div>
+</div>
+
+<div class="wordsearch-message" id="wordMessage" aria-live="polite">
+Click the first and last letter of a word to select it.
+</div>
+
+<div class="wordsearch-actions">
+
+<button type="button"
+class="wordsearch-button"
+id="restartWordSearch">
+↻ NEW GAME
+</button>
+
+</div>
+
+<p class="wordsearch-hint">
+Hint: Select the first letter, then select the last letter of the word.
+</p>
+
+</div>
+</div>
+</section>
+
+<!-- MORE OF MY WORLD SECTION -->
+
+<section class="section">
+
+<div class="container">
+
+<div class="section-head">
+
+<div>
+<div class="eyebrow">KEEP EXPLORING</div>
+<h2 class="display">More of my world</h2>
+</div>
+
+<p>
+Each page is a different chapter.
+Select one to continue exploring.
+</p>
+
+</div>
+
+<div class="grid-3">
+
+<a class="image-card" href="EDUCATION.HTML">
+
+<img src="images/home-education.jpg"
+alt="My education journey">
+
+<figcaption>
+02 / Education — My learning journey →
+</figcaption>
+
+</a>
+
+<a class="image-card" href="FAMILY.HTML">
+
+<img src="images/home-family.jpg"
+alt="My family">
+
+<figcaption>
+03 / Family — My favourite people →
+</figcaption>
+
+</a>
+
+<a class="image-card" href="CONTACT.HTML">
+
+<img src="images/home-contact.jpg"
+alt="Contact me">
+
+<figcaption>
+04 / Contact — Let's connect →
+</figcaption>
+
+</a>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- NEXT BUTTON -->
+
+<div class="page-navigation">
+<a href="EDUCATION.HTML" class="page-nav-btn next-btn">
+NEXT <span>→</span>
+</a>
+</div>
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+<a class="brand" href="HOMEPAGE.HTML">
+Dareline's Personal Space
+</a>
+
+<div class="footer-links">
+
+<a href="HOMEPAGE.HTML">Home</a>
+<a href="EDUCATION.HTML">Education</a>
+<a href="FAMILY.HTML">Family</a>
+<a href="CONTACT.HTML">Contact Me</a>
+
+</div>
+
+<p>© 2026 Dareline. All rights reserved.</p>
+
+<p class="footer-ownership">
+This personal website is created and owned by Dareline
+for academic purposes.
+</p>
+
+<p class="footer-updated">Last updated: November 2026</p>
+
+<p class="photo-caption">
+MY LIFE · MY JOURNEY · MY MEMORIES
+</p>
+
+</footer>
+
+<a class="back-top" href="#top" aria-label="Back to top">↑</a>
+
+<!-- WORD SEARCH JAVASCRIPT -->
+
+<script>
+const words = [
+    "FAMILY",
+    "FRIENDS",
+    "MUSIC",
+    "TRAVEL",
+    "EDUCATION",
+    "HOBBY",
+    "DREAM",
+    "MEMORIES"
+];
+
+const gridSize = 10;
+
+const wordGrid = document.getElementById("wordGrid");
+const wordList = document.getElementById("wordList");
+const wordsFoundDisplay = document.getElementById("wordsFound");
+const wordsRemainingDisplay = document.getElementById("wordsRemaining");
+const wordMessage = document.getElementById("wordMessage");
+const restartWordSearch = document.getElementById("restartWordSearch");
+
+let puzzle = [];
+let placements = [];
+let foundWords = [];
+let selectedStart = null;
+let selectedCells = [];
+
+const directions = [
+    [0, 1],
+    [1, 0],
+    [1, 1],
+    [-1, 1],
+    [0, -1],
+    [-1, 0],
+    [-1, -1],
+    [1, -1]
+];
+
+function createEmptyGrid() {
+    return Array.from(
+        { length: gridSize },
+        () => Array(gridSize).fill("")
+    );
+}
+
+function canPlaceWord(grid, word, row, col, dr, dc) {
+    const endRow = row + (word.length - 1) * dr;
+    const endCol = col + (word.length - 1) * dc;
+
+    if (
+        endRow < 0 || endRow >= gridSize ||
+        endCol < 0 || endCol >= gridSize
+    ) {
+        return false;
+    }
+
+    for (let i = 0; i < word.length; i++) {
+        const current = grid[row + i * dr][col + i * dc];
+
+        if (current !== "" && current !== word[i]) {
+            return false;
+        }
+    }
+
+    return true;
+}
+
+function placeWord(grid, word) {
+    const possiblePositions = [];
+
+    for (let row = 0; row < gridSize; row++) {
+        for (let col = 0; col < gridSize; col++) {
+            for (const [dr, dc] of directions) {
+                if (canPlaceWord(grid, word, row, col, dr, dc)) {
+                    possiblePositions.push({ row, col, dr, dc });
+                }
+            }
+        }
+    }
+
+    if (possiblePositions.length === 0) {
+        return false;
+    }
+
+    const position = possiblePositions[
+        Math.floor(Math.random() * possiblePositions.length)
+    ];
+
+    const { row, col, dr, dc } = position;
+
+    for (let i = 0; i < word.length; i++) {
+        const r = row + i * dr;
+        const c = col + i * dc;
+        grid[r][c] = word[i];
+    }
+
+    return true;
+}
+
+function generatePuzzle() {
+    puzzle = createEmptyGrid();
+    placements = [];
+
+    const shuffledWords = [...words].sort(
+        () => Math.random() - 0.5
+    );
+
+    shuffledWords.forEach(word => {
+        placeWord(puzzle, word);
+    });
+
+    const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+    for (let row = 0; row < gridSize; row++) {
+        for (let col = 0; col < gridSize; col++) {
+            if (puzzle[row][col] === "") {
+                puzzle[row][col] =
+                    alphabet[Math.floor(Math.random() * alphabet.length)];
+            }
+        }
+    }
+}
+
+function renderGrid() {
+    wordGrid.innerHTML = "";
+
+    for (let row = 0; row < gridSize; row++) {
+        for (let col = 0; col < gridSize; col++) {
+            const button = document.createElement("button");
+
+            button.type = "button";
+            button.className = "letter-cell";
+            button.textContent = puzzle[row][col];
+
+            button.dataset.row = row;
+            button.dataset.col = col;
+
+            button.setAttribute(
+                "aria-label",
+                puzzle[row][col] + " at row " + (row + 1) +
+                ", column " + (col + 1)
+            );
+
+            button.addEventListener("click", handleCellClick);
+
+            wordGrid.appendChild(button);
+        }
+    }
+}
+
+function renderWordList() {
+    const items = wordList.querySelectorAll("li");
+
+    items.forEach(item => {
+        const word = item.dataset.word;
+
+        item.classList.toggle(
+            "found-word",
+            foundWords.includes(word)
+        );
+    });
+}
+
+function updateWordStats() {
+    wordsFoundDisplay.textContent =
+        foundWords.length + " / " + words.length;
+
+    wordsRemainingDisplay.textContent =
+        words.length - foundWords.length;
+}
+
+function getLineCells(start, end) {
+    const rowDifference = end.row - start.row;
+    const colDifference = end.col - start.col;
+
+    const rowStep = Math.sign(rowDifference);
+    const colStep = Math.sign(colDifference);
+
+    const isStraight =
+        rowDifference === 0 ||
+        colDifference === 0 ||
+        Math.abs(rowDifference) === Math.abs(colDifference);
+
+    if (!isStraight) {
+        return null;
+    }
+
+    const distance = Math.max(
+        Math.abs(rowDifference),
+        Math.abs(colDifference)
+    );
+
+    const cells = [];
+
+    for (let i = 0; i <= distance; i++) {
+        cells.push({
+            row: start.row + i * rowStep,
+            col: start.col + i * colStep
+        });
+    }
+
+    return cells;
+}
+
+function getCellElement(row, col) {
+    return wordGrid.querySelector(
+        '.letter-cell[data-row="' + row + '"][data-col="' + col + '"]'
+    );
+}
+
+function clearSelection() {
+    selectedCells.forEach(cell => {
+        const element = getCellElement(cell.row, cell.col);
+
+        if (element && !element.classList.contains("found")) {
+            element.classList.remove("selected");
+        }
+    });
+
+    selectedCells = [];
+}
+
+function showSelection(cells) {
+    clearSelection();
+
+    selectedCells = cells;
+
+    cells.forEach(cell => {
+        const element = getCellElement(cell.row, cell.col);
+
+        if (element && !element.classList.contains("found")) {
+            element.classList.add("selected");
+        }
+    });
+}
+
+function getSelectedWord(cells) {
+    return cells.map(cell => {
+        return puzzle[cell.row][cell.col];
+    }).join("");
+}
+
+function handleCellClick(event) {
+    const cell = event.currentTarget;
+
+    const row = Number(cell.dataset.row);
+    const col = Number(cell.dataset.col);
+
+    const currentCell = { row, col };
+
+    if (cell.classList.contains("found")) {
+        wordMessage.textContent =
+            "That letter is already part of a found word.";
+        return;
+    }
+
+    if (!selectedStart) {
+        selectedStart = currentCell;
+
+        showSelection([currentCell]);
+
+        wordMessage.textContent =
+            "Now click the last letter of the word.";
+
+        return;
+    }
+
+    if (
+        selectedStart.row === currentCell.row &&
+        selectedStart.col === currentCell.col
+    ) {
+        clearSelection();
+        selectedStart = null;
+
+        wordMessage.textContent =
+            "Selection cleared. Choose a starting letter.";
+
+        return;
+    }
+
+    const cells = getLineCells(selectedStart, currentCell);
+
+    if (!cells) {
+        clearSelection();
+
+        selectedStart = currentCell;
+        showSelection([currentCell]);
+
+        wordMessage.textContent =
+            "Choose a straight line: horizontal, vertical or diagonal.";
+
+        return;
+    }
+
+    showSelection(cells);
+
+    const selectedWord = getSelectedWord(cells);
+    const reversedWord = selectedWord.split("").reverse().join("");
+
+    const matchedWord = words.find(word => {
+        return (
+            (word === selectedWord || word === reversedWord) &&
+            !foundWords.includes(word)
+        );
+    });
+
+    if (matchedWord) {
+        foundWords.push(matchedWord);
+
+        cells.forEach(cellPosition => {
+            const element = getCellElement(
+                cellPosition.row,
+                cellPosition.col
+            );
+
+            if (element) {
+                element.classList.remove("selected");
+                element.classList.add("found");
+            }
+        });
+
+        wordMessage.textContent =
+            "Well done! You found " + matchedWord + "!";
+
+        selectedStart = null;
+        selectedCells = [];
+
+        renderWordList();
+        updateWordStats();
+
+        if (foundWords.length === words.length) {
+            wordMessage.textContent =
+                "Congratulations! You found all 8 hidden words!";
+        }
+
+    } else {
+        wordMessage.textContent = "Not a word! Try again.";
+
+        setTimeout(() => {
+            clearSelection();
+        }, 450);
+
+        selectedStart = null;
+    }
+}
+
+function startWordSearch() {
+    selectedStart = null;
+    selectedCells = [];
+    foundWords = [];
+
+    generatePuzzle();
+    renderGrid();
+    renderWordList();
+    updateWordStats();
+
+    wordMessage.textContent =
+        "Click the first and last letter of a word to select it.";
+}
+
+restartWordSearch.addEventListener("click", startWordSearch);
+
+startWordSearch();
+</script>
+
+</body>
+</html>
