@@ -1,0 +1,1441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dareline's personal website">
+<title>Family | Dareline's Personal Space</title>
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--paper:#f7f2ec;
+--cream:#fffdf9;
+--sand:#e8ddd2;
+--taupe:#b9a89a;
+--brown:#000000;
+--ink:#000000;
+--muted:#000000;
+--line:#ded3c9;
+--accent:#000000;
+--shadow:0 14px 40px rgba(65,48,37,.09)
+}
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+margin:0;
+background:var(--paper);
+color:var(--ink);
+font-family:'DM Sans',Arial,sans-serif;
+font-size:15px;
+line-height:1.7
+}
+
+img{
+max-width:100%;
+display:block
+}
+
+a{color:inherit}
+
+/* NAVIGATION */
+.site-nav{
+height:auto;
+min-height:72px;
+padding:12px clamp(18px,5vw,76px);
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:24px;
+background:rgba(255,253,249,.96);
+position:sticky;
+top:0;
+z-index:50;
+border-bottom:1px solid rgba(89,72,62,.12);
+backdrop-filter:blur(12px)
+}
+
+.brand{
+font-family:'Playfair Display',Georgia,serif;
+font-size:21px;
+line-height:1.05;
+text-decoration:none;
+color:var(--brown);
+white-space:nowrap
+}
+
+.brand span{
+display:block;
+font-size:17px
+}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:clamp(12px,2.4vw,32px)
+}
+
+.nav-links a{
+text-decoration:none;
+font-size:11px;
+font-weight:700;
+letter-spacing:1.1px;
+color:#000000;
+padding:8px 0;
+border-bottom:1px solid transparent
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+border-color:var(--accent);
+color:#000000
+}
+
+/* GENERAL */
+.container{
+width:min(1120px,88%);
+margin:auto
+}
+
+.eyebrow{
+font-size:10px;
+letter-spacing:2.5px;
+text-transform:uppercase;
+color:var(--accent);
+font-weight:700
+}
+
+.display{
+font-family:'Playfair Display',Georgia,serif;
+font-weight:500;
+letter-spacing:-1.5px;
+line-height:1.08;
+color:var(--brown)
+}
+
+h1.display{
+font-size:clamp(42px,6vw,76px);
+margin:14px 0 18px
+}
+
+h2.display{
+font-size:clamp(30px,4vw,45px);
+margin:0 0 12px
+}
+
+h3{
+font-family:'Playfair Display',Georgia,serif;
+font-weight:500;
+color:var(--brown);
+font-size:23px;
+margin:0 0 10px
+}
+
+.lead{
+font-family:'Playfair Display',Georgia,serif;
+font-size:19px;
+color:#000000;
+line-height:1.55
+}
+
+.muted{color:var(--muted)}
+
+.section{
+padding:clamp(55px,8vw,100px) 0
+}
+
+.section-head{
+display:flex;
+align-items:end;
+justify-content:space-between;
+gap:24px;
+margin-bottom:32px
+}
+
+.section-head p{
+max-width:420px;
+margin:0;
+color:var(--muted)
+}
+
+.grid-2{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:36px
+}
+
+.grid-3{
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:22px
+}
+
+.panel{
+background:var(--cream);
+padding:clamp(22px,4vw,38px);
+box-shadow:var(--shadow)
+}
+
+.soft{background:#eee5dc}
+
+/* FAMILY BANNER */
+.banner{
+min-height:390px;
+display:flex;
+align-items:center;
+background-image:url('images/family-background.jpg');
+background-size:cover;
+background-position:center;
+position:relative;
+color:white
+}
+
+.banner:before{
+content:'';
+position:absolute;
+inset:0;
+background:linear-gradient(
+90deg,
+rgba(29,25,22,.58),
+rgba(29,25,22,.08)
+)
+}
+
+.banner .container{
+position:relative;
+z-index:1
+}
+
+.banner .display{
+color:white !important;
+max-width:560px
+}
+
+.banner p{
+max-width:440px;
+color:white !important
+}
+
+/* ABOUT FAMILY */
+.about-layout{
+display:grid;
+grid-template-columns:.85fr 1.15fr;
+gap:60px;
+align-items:center
+}
+
+.about-image{
+height:440px;
+object-fit:cover;
+width:100%;
+box-shadow:18px 18px 0 var(--sand)
+}
+
+/* OUR LITTLE MEMORY BOX */
+.memory-section{
+background:#eee5dc;
+text-align:center;
+overflow:hidden
+}
+
+.memory-intro{
+max-width:650px;
+margin:0 auto 38px
+}
+
+.memory-intro p{
+color:var(--muted)
+}
+
+.memory-box{
+max-width:950px;
+margin:auto;
+padding:35px;
+background:linear-gradient(145deg,#d7c4b3,#b99f8c);
+border:8px solid #c5ad99;
+border-radius:12px;
+box-shadow:
+0 18px 35px rgba(65,48,37,.16),
+inset 0 0 0 2px rgba(255,255,255,.25);
+position:relative
+}
+
+.memory-box:before{
+content:'';
+position:absolute;
+inset:12px;
+border:1px solid rgba(255,255,255,.35);
+border-radius:5px;
+pointer-events:none
+}
+
+.box-label{
+display:inline-block;
+background:#f8f0e8;
+color:#000000;
+padding:12px 30px;
+margin-bottom:28px;
+border:1px solid rgba(89,72,62,.2);
+box-shadow:0 5px 12px rgba(65,48,37,.1);
+font-family:'Playfair Display',Georgia,serif;
+font-size:22px;
+position:relative
+}
+
+.box-label span{
+display:block;
+font-family:'DM Sans',Arial,sans-serif;
+font-size:9px;
+letter-spacing:2px;
+text-transform:uppercase;
+margin-top:3px
+}
+
+.memory-grid{
+display:grid;
+grid-template-columns:repeat(5,minmax(0,1fr));
+gap:14px;
+position:relative
+}
+
+.memory-envelope{
+min-height:175px;
+padding:18px 10px;
+background:#fffaf3;
+border:1px solid #d6c6b8;
+border-radius:5px;
+box-shadow:0 7px 15px rgba(65,48,37,.12);
+cursor:pointer;
+color:#000000;
+font-family:'DM Sans',Arial,sans-serif;
+transition:transform .25s,box-shadow .25s;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center
+}
+
+.memory-envelope:hover{
+transform:translateY(-7px) rotate(-1deg);
+box-shadow:0 13px 22px rgba(65,48,37,.18)
+}
+
+.memory-envelope:focus-visible{
+outline:3px solid #000000;
+outline-offset:4px
+}
+
+.envelope-icon{
+font-size:38px;
+margin-bottom:12px;
+line-height:1.2
+}
+
+.envelope-title{
+font-family:'Playfair Display',Georgia,serif;
+font-size:15px;
+line-height:1.3;
+font-weight:600
+}
+
+.envelope-hint{
+font-size:9px;
+letter-spacing:1px;
+text-transform:uppercase;
+margin-top:9px;
+color:#000000
+}
+
+.memory-note{
+display:none;
+position:fixed;
+inset:0;
+z-index:150;
+background:rgba(32,26,22,.72);
+align-items:center;
+justify-content:center;
+padding:20px
+}
+
+.memory-note.open{
+display:flex
+}
+
+.note-paper{
+width:min(520px,100%);
+max-height:85vh;
+overflow-y:auto;
+background:#fffaf2;
+padding:42px 38px;
+position:relative;
+border:1px solid #e0d1c3;
+box-shadow:0 20px 60px rgba(0,0,0,.25);
+animation:noteAppear .3s ease;
+color:#000000
+}
+
+@keyframes noteAppear{
+from{
+opacity:0;
+transform:translateY(15px) scale(.97)
+}
+to{
+opacity:1;
+transform:translateY(0) scale(1)
+}
+}
+
+.note-decoration{
+font-size:30px;
+margin-bottom:12px
+}
+
+.note-paper h3{
+font-size:29px;
+margin-bottom:18px;
+color:#000000
+}
+
+.note-paper p{
+color:#000000;
+white-space:pre-line
+}
+
+.note-close{
+position:absolute;
+top:12px;
+right:17px;
+border:0;
+background:transparent;
+font-size:28px;
+color:#000000;
+cursor:pointer
+}
+
+.note-close:hover{
+color:#000000
+}
+
+.note-signature{
+font-family:'Playfair Display',Georgia,serif;
+font-style:italic;
+color:#000000;
+margin-top:25px
+}
+
+.memory-hint{
+font-size:11px;
+letter-spacing:1px;
+color:#000000;
+margin-top:25px;
+text-transform:uppercase
+}
+
+/* SIBLINGS */
+.sibling-image{
+width:145px;
+height:145px;
+object-fit:cover;
+border-radius:50%;
+margin:0 auto 18px
+}
+
+/* IMAGE CARDS */
+.image-card{
+background:var(--cream);
+box-shadow:var(--shadow);
+overflow:hidden;
+position:relative
+}
+
+.image-card img{
+width:100%;
+height:270px;
+object-fit:cover;
+cursor:zoom-in;
+transition:transform .5s
+}
+
+.image-card:hover img{
+transform:scale(1.035)
+}
+
+.image-card figcaption{
+padding:12px 14px;
+font-size:12px;
+color:#000000
+}
+
+/* PHOTO GALLERY */
+.masonry{
+columns:3 220px;
+column-gap:18px
+}
+
+.masonry figure{
+break-inside:avoid;
+margin:0 0 18px;
+background:var(--cream);
+padding:9px;
+box-shadow:var(--shadow)
+}
+
+.masonry img{
+width:100%;
+height:auto;
+max-height:430px;
+object-fit:cover;
+cursor:zoom-in
+}
+
+.masonry figcaption{
+padding:10px 4px 3px;
+font-family:'Playfair Display',Georgia,serif;
+color:#000000
+}
+
+/* PAGE NAVIGATION */
+.page-navigation{
+width:min(1120px,88%);
+margin:0 auto;
+padding:0 0 45px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:15px
+}
+
+.page-nav-btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+padding:12px 24px;
+border-radius:8px;
+text-decoration:none;
+font-size:11px;
+font-weight:700;
+letter-spacing:1px;
+transition:.25s
+}
+
+.back-btn{
+background:var(--sand);
+color:#000000;
+border:1px solid var(--sand)
+}
+
+.back-btn:hover{
+background:transparent;
+border-color:#000000;
+color:#000000
+}
+
+.next-btn{
+background:var(--brown);
+color:#ffffff;
+border:1px solid var(--brown)
+}
+
+.next-btn:hover{
+background:transparent;
+color:#000000
+}
+
+/* FOOTER */
+.site-footer{
+background:#dfd4ca;
+color:#000000;
+padding:35px 6%;
+text-align:center
+}
+
+.site-footer .brand{
+font-size:22px
+}
+
+.footer-links{
+display:flex;
+justify-content:center;
+gap:22px;
+flex-wrap:wrap;
+margin:18px 0
+}
+
+.footer-links a{
+text-decoration:none;
+font-size:11px;
+letter-spacing:1px;
+text-transform:uppercase;
+color:#000000
+}
+
+.photo-caption{
+font-size:10px;
+letter-spacing:1.5px;
+text-transform:uppercase;
+color:#000000
+}
+
+/* BACK TO TOP */
+.back-top{
+position:fixed;
+right:22px;
+bottom:22px;
+width:42px;
+height:42px;
+background:var(--brown);
+color:white;
+text-decoration:none;
+display:grid;
+place-items:center;
+border-radius:50%;
+box-shadow:var(--shadow);
+z-index:20
+}
+
+/* LIGHTBOX */
+.lightbox{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(20,18,16,.92);
+z-index:100;
+align-items:center;
+justify-content:center;
+padding:30px
+}
+
+.lightbox.open{
+display:flex
+}
+
+.lightbox img{
+max-width:min(92vw,1100px);
+max-height:85vh;
+object-fit:contain
+}
+
+.lightbox button{
+position:absolute;
+top:18px;
+right:25px;
+background:none;
+border:0;
+color:white;
+font-size:36px;
+cursor:pointer
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+.memory-grid{
+grid-template-columns:repeat(3,minmax(0,1fr))
+}
+
+}
+
+@media(max-width:760px){
+
+.site-nav{
+flex-wrap:nowrap;
+justify-content:space-between;
+align-items:center;
+gap:12px;
+padding:12px 16px
+}
+
+.brand{
+text-align:left;
+font-size:18px
+}
+
+.brand span{font-size:14px}
+
+.nav-links{
+display:flex;
+width:auto;
+max-width:66%;
+flex-wrap:wrap;
+justify-content:flex-end;
+align-items:center;
+gap:4px 13px;
+padding:0
+}
+
+.nav-links a{
+width:auto;
+padding:5px 0;
+font-size:9px;
+white-space:nowrap
+}
+
+.about-layout,
+.grid-2{
+grid-template-columns:1fr;
+gap:28px
+}
+
+.grid-3{
+grid-template-columns:repeat(2,minmax(0,1fr))
+}
+
+.section-head{
+display:block
+}
+
+.section-head p{
+margin-top:12px
+}
+
+.about-image{
+height:340px
+}
+
+.memory-box{
+padding:25px 18px
+}
+
+.memory-grid{
+grid-template-columns:repeat(2,minmax(0,1fr))
+}
+
+}
+
+@media(max-width:460px){
+
+.grid-3{
+grid-template-columns:1fr
+}
+
+.masonry{
+columns:2 150px
+}
+
+.about-image{
+height:300px
+}
+
+.memory-grid{
+grid-template-columns:1fr 1fr;
+gap:10px
+}
+
+.memory-envelope{
+min-height:150px;
+padding:14px 8px
+}
+
+.envelope-title{
+font-size:13px
+}
+
+.note-paper{
+padding:38px 24px
+}
+
+.note-paper h3{
+font-size:25px
+}
+
+}
+
+/* ENSURE ALL FONT COLOURS ARE BLACK */
+body,
+body p,
+body li,
+body span,
+body label,
+body figcaption,
+body a,
+body button,
+body input,
+body textarea,
+.site-nav a,
+.brand,
+.nav-links a,
+.display,
+h1,
+h2,
+h3,
+.lead,
+.eyebrow,
+.muted,
+.memory-envelope,
+.envelope-hint,
+.note-paper,
+.note-paper p,
+.note-paper h3,
+.note-signature,
+.memory-hint,
+.photo-caption,
+.footer-links a,
+.site-footer,
+.site-footer p{
+color:#000000 !important
+}
+
+/* KEEP WHITE TEXT ON DARK BACKGROUNDS */
+.banner .display,
+.banner p,
+.next-btn,
+.back-top,
+.lightbox button{
+color:#ffffff !important
+}
+
+</style>
+</head>
+
+<body id="top">
+
+<!-- NAVIGATION -->
+<header class="site-nav">
+
+<a class="brand" href="HOMEPAGE.HTML">
+Dareline's
+<span>Personal Space</span>
+</a>
+
+<nav class="nav-links">
+<a href="HOMEPAGE.HTML">HOME</a>
+<a href="EDUCATION.HTML">EDUCATION</a>
+<a href="FAMILY.HTML" class="active">FAMILY</a>
+<a href="CONTACT.HTML">CONTACT ME</a>
+</nav>
+
+</header>
+
+<main>
+
+<!-- FAMILY BANNER -->
+<section class="banner">
+
+<div class="container">
+
+<h1 class="display">
+My Family<br>& Friends
+</h1>
+
+<p class="lead">
+The people who make ordinary moments meaningful.
+</p>
+
+</div>
+
+</section>
+
+<!-- ABOUT MY FAMILY -->
+<section class="section">
+
+<div class="container about-layout">
+
+<div>
+
+<div class="eyebrow">MY FOUNDATION</div>
+
+<h2 class="display">About my family</h2>
+
+<p class="lead">My greatest support system.</p>
+
+<p>
+Family means love, encouragement and having people who stand beside me through different seasons of life. This section is dedicated to the people who have helped shape my story.
+</p>
+
+<p>
+Family is one of the most important parts of my life. They have always been a source of love, support and encouragement throughout my journey. I appreciate the little moments we share, whether it is spending time together, celebrating special occasions or simply having conversations at home. Our family traditions help us stay connected and remind us of the importance of togetherness, respect and caring for one another. What I appreciate most about my family is their unconditional love and the way they continue to support me through both happy and challenging times. I am truly grateful to have them as part of my life because they make every memory more meaningful.
+</p>
+
+</div>
+
+<div>
+
+<img
+class="about-image"
+src="images/about-family.jpg"
+alt="My family">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- OUR LITTLE MEMORY BOX -->
+<section class="section memory-section" id="memory-box">
+
+<div class="container">
+
+<div class="memory-intro">
+
+<div class="eyebrow">A BOX FULL OF LOVE</div>
+
+<h2 class="display">Our Little Memory Box</h2>
+
+<p class="lead">
+A little collection of love, laughter and memories that will stay in my heart forever.
+</p>
+
+<p>
+Every family has its own special stories. Open each little envelope to discover some of my favourite memories, appreciation and wishes for my family.
+</p>
+
+</div>
+
+<div class="memory-box">
+
+<div class="box-label">
+Our Little Memory Box
+<span>Made with love · Kept forever</span>
+</div>
+
+<div class="memory-grid">
+
+<button class="memory-envelope" type="button"
+onclick="openMemory(0)">
+<span class="envelope-icon">💌</span>
+<span class="envelope-title">My Favourite Family Memory</span>
+<span class="envelope-hint">Click to open</span>
+</button>
+
+<button class="memory-envelope" type="button"
+onclick="openMemory(1)">
+<span class="envelope-icon">🤎</span>
+<span class="envelope-title">Things I Love About My Family</span>
+<span class="envelope-hint">Click to open</span>
+</button>
+
+<button class="memory-envelope" type="button"
+onclick="openMemory(2)">
+<span class="envelope-icon">📸</span>
+<span class="envelope-title">Unforgettable Moments</span>
+<span class="envelope-hint">Click to open</span>
+</button>
+
+<button class="memory-envelope" type="button"
+onclick="openMemory(3)">
+<span class="envelope-icon">🌷</span>
+<span class="envelope-title">A Special Message for My Family</span>
+<span class="envelope-hint">Click to open</span>
+</button>
+
+<button class="memory-envelope" type="button"
+onclick="openMemory(4)">
+<span class="envelope-icon">✨</span>
+<span class="envelope-title">My Wishes for the Future</span>
+<span class="envelope-hint">Click to open</span>
+</button>
+
+</div>
+
+</div>
+
+<p class="memory-hint">
+♡ Click an envelope to read its little message ♡
+</p>
+
+</div>
+
+</section>
+
+<!-- MEMORY NOTE POPUP -->
+<div class="memory-note" id="memoryNote"
+role="dialog" aria-modal="true"
+aria-labelledby="noteTitle"
+onclick="closeMemoryOutside(event)">
+
+<div class="note-paper">
+
+<button class="note-close" type="button"
+onclick="closeMemory()"
+aria-label="Close note">×</button>
+
+<div class="note-decoration">🤎</div>
+
+<h3 id="noteTitle">A Little Memory</h3>
+
+<p id="noteMessage"></p>
+
+<div class="note-signature">
+With love, Dareline ♡
+</div>
+
+</div>
+
+</div>
+
+<!-- MY SIBLINGS -->
+<section class="section soft">
+
+<div class="container">
+
+<div class="section-head">
+
+<div>
+<div class="eyebrow">MY BROTHERS & SISTERS</div>
+<h2 class="display">My Siblings</h2>
+</div>
+
+<p>
+My siblings are an important part of my life. We share countless memories, laughter and experiences together.
+</p>
+
+</div>
+
+<div class="grid-3">
+
+<article class="panel" style="text-align:center">
+
+<img
+class="sibling-image"
+src="images/family-member-1.jpg"
+alt="My Sibling 1">
+
+<h3>Nur Aisyah Umairah Binti Dealision</h3>
+
+<p class="muted">My Eldest Sister</p>
+
+<p>
+[Write a short description about your sibling.]
+</p>
+
+</article>
+
+<article class="panel" style="text-align:center">
+
+<img
+class="sibling-image"
+src="images/family-member-2.jpg"
+alt="My sibling 2">
+
+<h3>George Maxwell Dealision</h3>
+
+<p class="muted">My Brother</p>
+
+<p>
+[Write a short description about your sibling.]
+</p>
+
+</article>
+
+<article class="panel" style="text-align:center">
+
+<img
+class="sibling-image"
+src="images/family-member-3.jpg"
+alt="My sibling 3">
+
+<h3>Dareline Audline Dealision</h3>
+
+<p class="muted">Myself</p>
+
+<p>
+[Write a short description about your sibling.]
+</p>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MY FRIENDS -->
+<section class="section">
+
+<div class="container">
+
+<div class="section-head">
+
+<div>
+<div class="eyebrow">FRIENDSHIP</div>
+<h2 class="display">My Friends</h2>
+</div>
+
+<p>
+Good friends make the journey brighter. These are some of the people who make my life more meaningful through laughter, support and unforgettable memories.
+</p>
+
+</div>
+
+<div class="grid-3">
+
+<figure class="image-card">
+<img src="images/friends-1.jpg" alt="Friends memory 1">
+<figcaption>Beautiful moments together</figcaption>
+</figure>
+
+<figure class="image-card">
+<img src="images/friends-2.jpg" alt="Friends memory 2">
+<figcaption>Friendship memories</figcaption>
+</figure>
+
+<figure class="image-card">
+<img src="images/friends-3.jpg" alt="Friends memory 3">
+<figcaption>Little adventures</figcaption>
+</figure>
+
+<figure class="image-card">
+<img src="images/friends-4.jpg" alt="Friends memory 4">
+<figcaption>Laughing together</figcaption>
+</figure>
+
+<figure class="image-card">
+<img src="images/friends-5.jpg" alt="Friends memory 5">
+<figcaption>Memories to treasure</figcaption>
+</figure>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TRAVEL MEMORIES -->
+<section class="section soft">
+
+<div class="container">
+
+<div class="section-head">
+
+<div>
+<div class="eyebrow">COLLECTED MEMORIES</div>
+<h2 class="display">Travel Memories</h2>
+</div>
+
+<p>
+Places visited, beautiful scenery, little discoveries and unforgettable experiences from my journeys.
+</p>
+
+</div>
+
+<div class="grid-3">
+
+<figure class="image-card">
+<img src="images/travel-1.jpg" alt="Travel memory 1">
+<figcaption>Beautiful destination</figcaption>
+</figure>
+
+<figure class="image-card">
+<img src="images/travel-2.jpg" alt="Travel memory 2">
+<figcaption>Exploring new places</figcaption>
+</figure>
+
+<figure class="image-card">
+<img src="images/travel-3.jpg" alt="Travel memory 3">
+<figcaption>Wonderful scenery</figcaption>
+</figure>
+
+<figure class="image-card">
+<img src="images/travel-4.jpg" alt="Travel memory 4">
+<figcaption>Little adventures</figcaption>
+</figure>
+
+<figure class="image-card">
+<img src="images/travel-5.jpg" alt="Travel memory 5">
+<figcaption>Enjoying the journey</figcaption>
+</figure>
+
+<figure class="image-card">
+<img src="images/travel-6.jpg" alt="Travel memory 6">
+<figcaption>Special moments</figcaption>
+</figure>
+
+<figure class="image-card">
+<img src="images/travel-7.jpg" alt="Travel memory 7">
+<figcaption>Memories with loved ones</figcaption>
+</figure>
+
+<figure class="image-card">
+<img src="images/travel-8.jpg" alt="Travel memory 8">
+<figcaption>A journey to remember</figcaption>
+</figure>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PICTURES IN MY GALLERY -->
+<section class="section">
+
+<div class="container">
+
+<div class="section-head">
+
+<div>
+<div class="eyebrow">LIFE IN FRAMES</div>
+<h2 class="display">Pictures in My Gallery</h2>
+</div>
+
+<p>
+A collection of special moments, favourite people and beautiful memories that I want to keep forever.
+</p>
+
+</div>
+
+<div class="masonry">
+
+<figure>
+<img src="images/gallery-1.jpg" alt="Gallery picture 1">
+<figcaption>Little celebrations</figcaption>
+</figure>
+
+<figure>
+<img src="images/gallery-2.jpg" alt="Gallery picture 2">
+<figcaption>Somewhere peaceful</figcaption>
+</figure>
+
+<figure>
+<img src="images/gallery-3.jpg" alt="Gallery picture 3">
+<figcaption>Golden hour</figcaption>
+</figure>
+
+<figure>
+<img src="images/gallery-4.jpg" alt="Gallery picture 4">
+<figcaption>On the way</figcaption>
+</figure>
+
+<figure>
+<img src="images/gallery-5.jpg" alt="Gallery picture 5">
+<figcaption>Favourite people</figcaption>
+</figure>
+
+<figure>
+<img src="images/gallery-6.jpg" alt="Gallery picture 6">
+<figcaption>Unforgettable days</figcaption>
+</figure>
+
+<figure>
+<img src="images/gallery-7.jpg" alt="Gallery picture 7">
+<figcaption>Happy little moments</figcaption>
+</figure>
+
+<figure>
+<img src="images/gallery-8.jpg" alt="Gallery picture 8">
+<figcaption>Beautiful memories</figcaption>
+</figure>
+
+<figure>
+<img src="images/gallery-9.jpg" alt="Gallery picture 9">
+<figcaption>My favourite memories</figcaption>
+</figure>
+
+<figure>
+<img src="images/gallery-10.jpg" alt="Gallery picture 10">
+<figcaption>Moments to remember</figcaption>
+</figure>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- PAGE NAVIGATION -->
+<div class="page-navigation">
+
+<a href="EDUCATION.HTML" class="page-nav-btn back-btn">
+<span>←</span> BACK
+</a>
+
+<a href="CONTACT.HTML" class="page-nav-btn next-btn">
+NEXT <span>→</span>
+</a>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+<a class="brand" href="HOMEPAGE.HTML">
+Dareline's Personal Space
+</a>
+
+<div class="footer-links">
+
+<a href="HOMEPAGE.HTML">Home</a>
+<a href="EDUCATION.HTML">Education</a>
+<a href="FAMILY.HTML">Family</a>
+<a href="CONTACT.HTML">Contact Me</a>
+
+</div>
+
+<p>
+© 2026 Dareline. All rights reserved.<br>
+This personal website is created and owned by Dareline
+for academic purposes.
+</p>
+
+<p>Last updated: November 2026</p>
+
+<p class="photo-caption">
+MY LIFE · MY JOURNEY · MY MEMORIES
+</p>
+
+</footer>
+
+<!-- BACK TO TOP -->
+<a class="back-top" href="#top" aria-label="Back to top">↑</a>
+
+<!-- IMAGE LIGHTBOX -->
+<div class="lightbox" id="lightbox"
+onclick="closeLightbox(event)">
+
+<button aria-label="Close image">×</button>
+
+<img
+id="lightboxImage"
+src=""
+alt="Expanded gallery image">
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+
+/* MEMORY BOX MESSAGES */
+
+const memoryMessages = [
+
+{
+title:"My Favourite Family Memory",
+icon:"💌",
+message:"One of my favourite things about my family is the time we spend together. Whether it is celebrating special occasions, sharing meals or simply talking and laughing, every little moment becomes a beautiful memory. These are the moments I wish I could keep forever."
+},
+
+{
+title:"Things I Love About My Family",
+icon:"🤎",
+message:"I love my family because they are always an important part of my life. I appreciate their love, care, patience and support. They make me feel that I am never alone, even during difficult times. I am grateful to have them in my life."
+},
+
+{
+title:"Unforgettable Moments",
+icon:"📸",
+message:"There are so many little moments with my family that I will always remember. From funny conversations and family gatherings to simple everyday activities, each experience has its own meaning. Even the smallest moments can become the greatest memories."
+},
+
+{
+title:"A Special Message for My Family",
+icon:"🌷",
+message:"To my beloved family, thank you for everything you have done for me. Thank you for your endless love, encouragement and understanding. I may not always express my feelings, but I truly appreciate every little thing. I love you all so much."
+},
+
+{
+title:"My Wishes for the Future",
+icon:"✨",
+message:"My biggest wish is for my family to always stay happy, healthy and together. I hope we will continue creating beautiful memories, achieving our dreams and supporting one another. No matter where life takes us, I hope our love will always remain strong."
+}
+
+];
+
+
+/* OPEN MEMORY NOTE */
+
+function openMemory(index){
+
+const memory = memoryMessages[index];
+
+if(!memory){
+return;
+}
+
+document.getElementById("noteTitle").textContent =
+memory.icon + " " + memory.title;
+
+document.getElementById("noteMessage").textContent =
+memory.message;
+
+document.getElementById("memoryNote").classList.add("open");
+
+document.body.style.overflow="hidden";
+
+}
+
+
+/* CLOSE MEMORY NOTE */
+
+function closeMemory(){
+
+document.getElementById("memoryNote").classList.remove("open");
+
+document.body.style.overflow="";
+
+}
+
+
+/* CLOSE NOTE WHEN CLICKING OUTSIDE */
+
+function closeMemoryOutside(event){
+
+if(event.target.id==="memoryNote"){
+closeMemory();
+}
+
+}
+
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown",function(event){
+
+if(event.key==="Escape"){
+
+closeMemory();
+
+document.getElementById("lightbox").classList.remove("open");
+
+document.body.style.overflow="";
+
+}
+
+});
+
+
+/* IMAGE LIGHTBOX */
+
+document.querySelectorAll('.masonry img, .image-card img').forEach(function(img){
+
+img.addEventListener('click',function(){
+
+document.getElementById('lightboxImage').src=this.src;
+
+document.getElementById('lightbox').classList.add('open');
+
+});
+
+});
+
+
+/* CLOSE LIGHTBOX */
+
+function closeLightbox(event){
+
+if(event.target.id==='lightbox' ||
+event.target.tagName==='BUTTON'){
+
+document.getElementById('lightbox').classList.remove('open');
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

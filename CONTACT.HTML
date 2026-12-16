@@ -1,0 +1,1682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dareline's personal website">
+<title>Contact Me | Dareline's Personal Space</title>
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --paper: #f7f2ec;
+    --cream: #fffdf9;
+    --sand: #e8ddd2;
+    --taupe: #b9a89a;
+    --brown: #59483e;
+    --ink: #000000;
+    --muted: #000000;
+    --line: #ded3c9;
+    --accent: #80695b;
+    --shadow: 0 14px 40px rgba(65,48,37,.09);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: #000000;
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+body, p, span, li, label, input, textarea, a,
+strong, small, div, h1, h2, h3, h4 {
+    color: #000000;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: #000000;
+}
+
+/* NAVIGATION */
+
+.site-nav {
+    min-height: 72px;
+    padding: 12px clamp(18px, 5vw, 76px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: rgba(255,253,249,.96);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    border-bottom: 1px solid rgba(89,72,62,.12);
+    backdrop-filter: blur(12px);
+}
+
+.brand {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 21px;
+    line-height: 1.05;
+    text-decoration: none;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.brand span {
+    display: block;
+    font-size: 17px;
+    color: #000000;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: clamp(12px, 2.4vw, 32px);
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+    color: #000000;
+    padding: 8px 0;
+    border-bottom: 1px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    border-color: var(--accent);
+    color: #000000;
+}
+
+/* GENERAL */
+
+.container {
+    width: min(1120px, 88%);
+    margin: auto;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #000000;
+    font-weight: 700;
+}
+
+.display {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 500;
+    letter-spacing: -1.5px;
+    line-height: 1.08;
+    color: #000000;
+}
+
+h1.display {
+    font-size: clamp(42px, 6vw, 76px);
+    margin: 14px 0 18px;
+}
+
+h2.display {
+    font-size: clamp(30px, 4vw, 45px);
+    margin: 0 0 12px;
+}
+
+h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 500;
+    color: #000000;
+    font-size: 23px;
+    margin: 0 0 10px;
+}
+
+.lead {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 19px;
+    color: #000000;
+    line-height: 1.55;
+}
+
+.muted {
+    color: #000000;
+}
+
+.section {
+    padding: clamp(55px, 8vw, 100px) 0;
+}
+
+.section-head {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.section-head p {
+    max-width: 420px;
+    margin: 0;
+    color: #000000;
+}
+
+.rule {
+    height: 1px;
+    background: var(--line);
+    margin: 26px 0;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--brown);
+    color: #000000;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid var(--brown);
+    transition: .25s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: transparent;
+    color: #000000;
+}
+
+.btn-light {
+    background: transparent;
+    color: #000000;
+}
+
+.btn-light:hover {
+    background: var(--brown);
+    color: #000000;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 590px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #e8ddd3;
+}
+
+.hero-copy {
+    padding: clamp(45px, 8vw, 110px) 8vw clamp(45px, 8vw, 90px) max(6vw, calc((100vw - 1120px)/2));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.hero-copy p {
+    max-width: 470px;
+}
+
+.hero-photo {
+    min-height: 590px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 28%;
+}
+
+.hero-photo:after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(232,221,211,.12), transparent 35%);
+}
+
+/* HERO WHITE TEXT */
+
+.hero-copy h1,
+.hero-copy .lead,
+.hero-copy .muted {
+    color: #ffffff !important;
+}
+
+.hero-copy .btn {
+    color: #ffffff !important;
+}
+
+/* LAYOUT */
+
+.photo-caption {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #000000;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px;
+    align-items: start;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.panel {
+    background: var(--cream);
+    padding: clamp(22px, 4vw, 38px);
+    box-shadow: var(--shadow);
+}
+
+.soft {
+    background: #eee5dc;
+}
+
+/* ABOUT ME */
+
+.about-note {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    padding: clamp(28px, 5vw, 55px);
+    background: var(--cream);
+    box-shadow: var(--shadow);
+}
+
+.about-note .eyebrow {
+    margin-bottom: 18px;
+}
+
+.about-note h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(30px, 4vw, 43px);
+    letter-spacing: -.5px;
+    line-height: 1.2;
+    color: #000000;
+    margin-bottom: 22px;
+}
+
+.about-note p {
+    max-width: 680px;
+    margin: 14px auto;
+    color: #000000;
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.about-note .quote {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20px;
+    font-style: italic;
+    color: #000000;
+    margin-top: 28px;
+}
+
+/* CONTACT DETAILS */
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-list li {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.contact-list strong {
+    display: block;
+    color: #000000;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 19px;
+}
+
+.contact-list a {
+    text-decoration: none;
+    color: #000000;
+    overflow-wrap: anywhere;
+}
+
+.contact-list a:hover {
+    color: #000000;
+}
+
+/* SOCIAL MEDIA */
+
+.social-card {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    background: var(--cream);
+    padding: 30px 18px;
+    box-shadow: var(--shadow);
+    transition: .3s;
+}
+
+.social-card:hover {
+    transform: translateY(-6px);
+}
+
+.social-card .social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 14px;
+    min-height: 65px;
+}
+
+.social-icon img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.social-card h3 {
+    margin-bottom: 7px;
+}
+
+.social-card p {
+    margin: 0;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #000000;
+    font-weight: 700;
+}
+
+/* CONTACT FORM */
+
+.form-field {
+    margin: 0 0 18px;
+}
+
+.form-field label {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #000000;
+    margin-bottom: 7px;
+    font-weight: 700;
+}
+
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid var(--line);
+    background: var(--cream);
+    font: inherit;
+    color: #000000;
+    outline: none;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+    border-color: var(--accent);
+}
+
+.form-field textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+/* DROP A MESSAGE WHITE TEXT */
+
+.panel .eyebrow,
+.panel h2,
+.panel > p,
+.panel .btn {
+    color: #ffffff !important;
+}
+
+/* IMD138 QUIZ */
+
+.quiz-section {
+    background: var(--paper);
+}
+
+.quiz-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.quiz-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.quiz-box {
+    background: var(--cream);
+    padding: clamp(22px, 4vw, 38px);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+}
+
+.quiz-progress-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 12px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #000000;
+}
+
+.progress-track {
+    width: 100%;
+    height: 8px;
+    background: var(--sand);
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 28px;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 20%;
+    background: var(--brown);
+    border-radius: 20px;
+    transition: width .3s ease;
+}
+
+.quiz-question-number {
+    display: inline-block;
+    background: var(--sand);
+    color: #000000;
+    padding: 6px 14px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+
+.quiz-question {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(21px, 3vw, 27px);
+    color: #000000;
+    margin: 0 0 22px;
+    line-height: 1.4;
+}
+
+.quiz-option {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 14px 16px;
+    margin: 12px 0;
+    border: 1px solid var(--line);
+    background: #fffdf9;
+    cursor: pointer;
+    transition: .2s;
+    border-radius: 5px;
+    color: #000000;
+}
+
+.quiz-option:hover {
+    border-color: var(--accent);
+    background: #f4eee7;
+}
+
+.quiz-option.selected {
+    border: 2px solid var(--brown);
+    background: #eee5dc;
+}
+
+.quiz-option input {
+    accent-color: var(--brown);
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.quiz-option span {
+    color: #000000;
+    font-size: 14px;
+}
+
+.quiz-feedback {
+    display: none;
+    padding: 16px 18px;
+    margin-top: 20px;
+    background: #eee5dc;
+    border-left: 4px solid var(--brown);
+    color: #000000;
+}
+
+.quiz-feedback p {
+    margin: 5px 0 0;
+    font-size: 13px;
+    color: #000000;
+}
+
+.quiz-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.quiz-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--brown);
+    color: #000000;
+    padding: 13px 25px;
+    border: 1px solid var(--brown);
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.quiz-submit:hover {
+    background: transparent;
+    color: #000000;
+}
+
+.quiz-submit:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+.quiz-result {
+    display: none;
+    margin-top: 28px;
+    padding: 30px;
+    background: #eee5dc;
+    border: 1px solid var(--line);
+    text-align: center;
+}
+
+.quiz-result h3 {
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+.quiz-result p {
+    color: #000000;
+    margin: 8px 0;
+}
+
+.quiz-result .final-score {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.result-feedback {
+    text-align: left;
+    margin-top: 22px;
+    padding-top: 15px;
+    border-top: 1px solid var(--line);
+}
+
+.result-feedback p {
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+.quiz-reset {
+    margin-top: 20px;
+    background: var(--brown);
+    color: #000000;
+    border: 1px solid var(--brown);
+    padding: 12px 25px;
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.quiz-reset:hover {
+    background: transparent;
+    color: #000000;
+}
+
+/* CLOSING BANNER */
+
+.banner {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: #000000;
+}
+
+.banner:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(29,25,22,.58), rgba(29,25,22,.08));
+}
+
+.banner .container {
+    position: relative;
+    z-index: 1;
+}
+
+.banner .display {
+    color: #ffffff !important;
+    max-width: 560px;
+}
+
+.banner p {
+    max-width: 440px;
+    color: #ffffff !important;
+}
+
+/* BACK BUTTONS */
+
+.page-navigation {
+    width: min(1120px, 88%);
+    margin: 0 auto;
+    padding: 35px 0 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.page-nav-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .25s;
+}
+
+.back-btn {
+    background: var(--sand);
+    color: #000000;
+    border: 1px solid var(--sand);
+}
+
+.back-btn:hover {
+    background: transparent;
+    border-color: var(--brown);
+    color: #000000;
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: #dfd4ca;
+    color: #000000;
+    padding: 35px 6%;
+    text-align: center;
+}
+
+.site-footer .brand {
+    font-size: 22px;
+    color: #000000;
+}
+
+.site-footer p {
+    margin: 8px 0;
+    color: #000000;
+}
+
+.footer-ownership {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #000000;
+    max-width: 600px;
+    margin: 15px auto 0 !important;
+}
+
+.footer-updated {
+    font-size: 11px;
+    color: #000000;
+    margin-top: 8px !important;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+    margin: 18px 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #000000;
+}
+
+.back-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 42px;
+    height: 42px;
+    background: var(--brown);
+    color: #000000;
+    text-decoration: none;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    box-shadow: var(--shadow);
+    z-index: 20;
+}
+
+.notice {
+    font-size: 12px;
+    color: #000000;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 760px) {
+
+    .site-nav {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 16px;
+    }
+
+    .brand {
+        text-align: left;
+        font-size: 18px;
+    }
+
+    .brand span {
+        font-size: 14px;
+    }
+
+    .nav-links {
+        display: flex;
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 4px 16px;
+        padding-top: 8px;
+    }
+
+    .nav-links a {
+        width: auto;
+        padding: 5px 0;
+        font-size: 9px;
+        white-space: nowrap;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-copy {
+        padding: 58px 7%;
+    }
+
+    .hero-photo {
+        min-height: 430px;
+        height: 430px;
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section-head {
+        display: block;
+    }
+
+    .section-head p {
+        margin-top: 12px;
+    }
+}
+
+@media (max-width: 460px) {
+
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-photo {
+        height: 360px;
+        min-height: 360px;
+    }
+
+    .footer-links {
+        gap: 12px;
+    }
+
+    .page-navigation {
+        gap: 10px;
+    }
+
+    .page-nav-btn {
+        padding: 11px 16px;
+        font-size: 10px;
+    }
+
+    .quiz-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .quiz-submit {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body id="top">
+
+<!-- NAVIGATION BAR -->
+
+<header class="site-nav">
+
+    <a class="brand" href="HOMEPAGE.HTML">
+        Dareline's
+        <span>Personal Space</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="HOMEPAGE.HTML">HOME</a>
+        <a href="EDUCATION.HTML">EDUCATION</a>
+        <a href="FAMILY.HTML">FAMILY</a>
+        <a href="CONTACT.HTML" class="active">CONTACT ME</a>
+    </nav>
+
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="hero" style="min-height:470px; grid-template-columns:1.05fr .95fr">
+
+    <div class="hero-copy">
+
+        <h1 class="display">
+            Let's<br>Connect.
+        </h1>
+
+        <p class="lead">
+            I'd love to hear from you.
+        </p>
+
+        <p class="muted">
+            Whether you want to say hello, share an idea or connect
+            on social media, you can find me through the links below.
+        </p>
+
+        <a class="btn" href="#get-in-touch">
+            GET IN TOUCH ↓
+        </a>
+
+    </div>
+
+    <div class="hero-photo">
+
+        <img src="images/contact-hero.jpg"
+             alt="My favourite picture">
+
+    </div>
+
+</section>
+
+<!-- A LITTLE NOTE ABOUT ME -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="about-note">
+
+            <div class="eyebrow">A LITTLE INTRODUCTION</div>
+
+            <h2>A Little Note About Me</h2>
+
+            <p>
+                Hello! I'm Dareline. Thank you for visiting my personal
+                website and taking a little time to explore my world.
+            </p>
+
+            <p>
+                I'm someone who enjoys appreciating simple things in life.
+                I may not take many pictures of myself, but I love capturing
+                beautiful scenery, delicious food and meaningful moments
+                that I would love to remember.
+            </p>
+
+            <p>
+                This website is a little collection of my journey,
+                including my education, family, experiences and memories.
+                I hope you enjoy exploring every little part of it!
+            </p>
+
+            <div class="quote">
+                "Every little moment has a story worth remembering."
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT DETAILS AND FORM -->
+
+<section class="section" id="get-in-touch">
+
+    <div class="container grid-2">
+
+        <div>
+
+            <div class="eyebrow">CONTACT DETAILS</div>
+
+            <h2 class="display">Find me here</h2>
+
+            <p class="muted">
+                Feel free to reach out to me through any of these
+                platforms. I would be happy to hear from you!
+            </p>
+
+            <ul class="contact-list">
+
+                <li>
+                    <strong>Email</strong>
+                    <a href="mailto:darelineeeaudlineee@gmail.com">
+                        darelineeeaudlineee@gmail.com
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Instagram</strong>
+                    <a href="https://www.instagram.com/darelinedealison?fqnt=N3d4aTdiNTkwaDl1&utm_source=qr/"
+                       target="_blank" rel="noopener">
+                        @darelinedealison
+                    </a>
+                </li>
+
+                <li>
+                    <strong>WhatsApp</strong>
+                    <a href="https://wa.me/60194533198"
+                       target="_blank" rel="noopener">
+                        60194533198
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Facebook</strong>
+                    <a href="https://www.facebook.com/share/1SH9K5yAPv/?mibextid=wwXIfrE"
+                       target="_blank" rel="noopener">
+                       https://www.facebook.com/share/1SH9K5yAPv/?mibextid=wwXIfrE
+
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- CONTACT FORM -->
+
+        <div class="panel">
+
+            <div class="eyebrow">DROP A MESSAGE</div>
+
+            <h2 class="display">Send me a message</h2>
+
+            <p class="muted">
+                Have something to share? Fill in the form below
+                and send me a little note.
+            </p>
+
+            <form action="mailto:YOUR_EMAIL@example.com"
+                  method="post"
+                  enctype="text/plain">
+
+                <div class="form-field">
+                    <label for="visitor-name">Your name</label>
+                    <input id="visitor-name" name="Name" type="text"
+                           placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="visitor-email">Your email</label>
+                    <input id="visitor-email" name="Email" type="email"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="visitor-message">Your message</label>
+                    <textarea id="visitor-message" name="Message"
+                              placeholder="Write your message here..."
+                              required></textarea>
+                </div>
+
+                <button class="btn" type="submit">
+                    SEND MESSAGE →
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SOCIAL MEDIA SECTION -->
+
+<section class="section soft">
+
+    <div class="container" style="text-align:center">
+
+        <div class="eyebrow">FOLLOW ALONG</div>
+
+        <h2 class="display">Stay connected</h2>
+
+        <p class="muted">
+            Find me on social media and keep in touch.
+            Click on any platform below to visit my profile.
+        </p>
+
+        <div class="grid-3"
+             style="max-width:850px; margin:35px auto 0">
+
+            <a class="social-card"
+               href="https://www.instagram.com/darelinedealison?fqnt=N3d4aTdiNTkwaDl1&utm_source=qr"
+               target="_blank" rel="noopener">
+
+                <div class="social-icon">
+                    <img src="images/instagram.png" alt="Instagram Logo">
+                </div>
+
+                <h3>Instagram</h3>
+                <p>VISIT PROFILE ↗</p>
+
+            </a>
+
+            <a class="social-card"
+               href="https://wa.me/60194533198"
+               target="_blank" rel="noopener">
+
+                <div class="social-icon">
+                    <img src="images/whatsapp.png" alt="WhatsApp Logo">
+                </div>
+
+                <h3>WhatsApp</h3>
+                <p>SEND A MESSAGE ↗</p>
+
+            </a>
+
+            <a class="social-card"
+               href="https://www.facebook.com/share/1SH9K5yAPv/?mibextid=wwXIfr"
+               target="_blank" rel="noopener">
+
+                <div class="social-icon">
+                    <img src="images/facebook.png" alt="Facebook Logo">
+                </div>
+
+                <h3>Facebook</h3>
+                <p>VISIT PROFILE ↗</p>
+
+            </a>
+
+            <a class="social-card"
+               href="https://www.tiktok.com/@3spresso?_r=1&_t=ZS-9CGF6VZwoqr"
+               target="_blank" rel="noopener">
+
+                <div class="social-icon">
+                    <img src="images/tiktok.png" alt="TikTok Logo">
+                </div>
+
+                <h3>TikTok</h3>
+                <p>WATCH MY VIDEOS ↗</p>
+
+            </a>
+
+            <a class="social-card"
+               href="mailto:darelineeeaudlineee@gmail.com">
+
+                <div class="social-icon">
+                    <img src="images/email.png" alt="Email Logo">
+                </div>
+
+                <h3>Email</h3>
+                <p>SEND AN EMAIL ↗</p>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- IMD138 QUIZ SECTION -->
+
+<section class="section quiz-section" id="imd138-quiz">
+
+    <div class="container quiz-container">
+
+        <div class="quiz-intro">
+
+            <div class="eyebrow">A LITTLE LEARNING CHALLENGE</div>
+
+            <h2 class="display">Test Your Knowledge</h2>
+
+            <p class="muted">
+                Let's see what you remember about the Internet
+                and the Modern Web!
+            </p>
+
+            <p class="notice">
+                Answer these five questions. Each question carries one mark.
+            </p>
+
+        </div>
+
+        <div class="quiz-box" id="quizBox">
+
+            <div class="quiz-progress-info">
+                <span id="questionCounter">QUESTION 1 OF 5</span>
+                <span id="progressPercent">20%</span>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <div id="questionArea">
+
+                <div class="quiz-question-number" id="questionNumber">
+                    QUESTION 01
+                </div>
+
+                <h3 class="quiz-question" id="questionText"></h3>
+
+                <div id="optionsArea"></div>
+
+                <div class="quiz-feedback" id="questionFeedback"
+                     aria-live="polite"></div>
+
+                <div class="quiz-controls">
+
+                    <span class="notice" id="selectionHint">
+                        Choose one answer to continue.
+                    </span>
+
+                    <button class="quiz-submit" id="quizAction"
+                            type="button" disabled>
+                        CHECK ANSWER →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- FINAL RESULT -->
+
+        <div class="quiz-result" id="quizResult" aria-live="polite">
+
+            <div class="eyebrow">QUIZ COMPLETED</div>
+
+            <h3>Your Quiz Result</h3>
+
+            <div class="final-score" id="scoreText">0 / 5</div>
+
+            <p id="resultMessage"></p>
+
+            <div class="result-feedback" id="resultFeedback"></div>
+
+            <button class="quiz-reset" id="resetQuiz" type="button">
+                TRY AGAIN ↻
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CLOSING BANNER -->
+
+<section class="banner"
+         style="min-height:300px; background-image:url('images/contact-banner.jpg')">
+
+    <div class="container" style="text-align:center">
+
+        <h2 class="display">
+            Thank you for visiting.
+        </h2>
+
+        <p class="lead">
+            Until our paths cross again.
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- BACK AND BACK TO HOME BUTTONS -->
+
+<div class="page-navigation">
+
+    <a href="FAMILY.HTML" class="page-nav-btn back-btn">
+        <span>←</span> BACK
+    </a>
+
+    <a href="HOMEPAGE.HTML" class="page-nav-btn back-btn">
+        <span>←</span> BACK TO HOME
+    </a>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <a class="brand" href="HOMEPAGE.HTML">
+        Dareline's Personal Space
+    </a>
+
+    <div class="footer-links">
+        <a href="HOMEPAGE.HTML">Home</a>
+        <a href="EDUCATION.HTML">Education</a>
+        <a href="FAMILY.HTML">Family</a>
+        <a href="CONTACT.HTML">Contact Me</a>
+    </div>
+
+    <p>© 2026 Dareline. All rights reserved.</p>
+
+    <p class="footer-ownership">
+        This personal website is created and owned by Dareline
+        for academic purposes.
+    </p>
+
+    <p class="footer-updated">
+        Last updated: November 2026
+    </p>
+
+    <p class="photo-caption">
+        MY LIFE · MY JOURNEY · MY MEMORIES
+    </p>
+
+</footer>
+
+<!-- BACK TO TOP -->
+
+<a class="back-top" href="#top" aria-label="Back to top">
+    ↑
+</a>
+
+<script>
+
+/* IMD138 QUIZ QUESTIONS */
+
+const quizQuestions = [
+
+    {
+        question: "What is the Internet?",
+        options: [
+            "A global network of networks",
+            "A computer operating system",
+            "A type of computer hardware",
+            "A single website on the Web"
+        ],
+        answer: 0,
+        explanation: "The Internet is a global network that connects many networks around the world."
+    },
+
+    {
+        question: "What does the Web allow users to access?",
+        options: [
+            "Only computer files stored offline",
+            "Pages, media and web applications",
+            "Only email messages",
+            "Only computer programs"
+        ],
+        answer: 1,
+        explanation: "The Web provides access to web pages, media and web applications."
+    },
+
+    {
+        question: "What is the main function of DNS?",
+        options: [
+            "To create website designs",
+            "To protect a computer from viruses",
+            "To find an IP address from a domain name",
+            "To store website images"
+        ],
+        answer: 2,
+        explanation: "DNS helps translate a domain name into its corresponding IP address."
+    },
+
+    {
+        question: "What does HTTPS help protect?",
+        options: [
+            "The connection between the browser and website",
+            "The physical computer screen",
+            "The website's colour scheme",
+            "The computer's storage space"
+        ],
+        answer: 0,
+        explanation: "HTTPS helps secure the connection and protect data exchanged between a browser and a website."
+    },
+
+    {
+        question: "What should happen after a website is published?",
+        options: [
+            "Stop checking the website completely",
+            "Delete all website content",
+            "Avoid making any future changes",
+            "Measure, review and improve it"
+        ],
+        answer: 3,
+        explanation: "A published website should be measured, reviewed and improved over time."
+    }
+
+];
+
+let currentQuestion = 0;
+let selectedAnswer = null;
+let score = 0;
+let hasCheckedAnswer = false;
+let userAnswers = [];
+
+const questionCounter = document.getElementById("questionCounter");
+const progressPercent = document.getElementById("progressPercent");
+const progressFill = document.getElementById("progressFill");
+const questionNumber = document.getElementById("questionNumber");
+const questionText = document.getElementById("questionText");
+const optionsArea = document.getElementById("optionsArea");
+const questionFeedback = document.getElementById("questionFeedback");
+const quizAction = document.getElementById("quizAction");
+const selectionHint = document.getElementById("selectionHint");
+const quizBox = document.getElementById("quizBox");
+const quizResult = document.getElementById("quizResult");
+
+/* DISPLAY QUESTION */
+
+function displayQuestion() {
+
+    const question = quizQuestions[currentQuestion];
+
+    selectedAnswer = null;
+    hasCheckedAnswer = false;
+
+    questionCounter.textContent =
+        "QUESTION " + (currentQuestion + 1) + " OF 5";
+
+    progressPercent.textContent =
+        Math.round(((currentQuestion + 1) / 5) * 100) + "%";
+
+    progressFill.style.width =
+        ((currentQuestion + 1) / 5) * 100 + "%";
+
+    questionNumber.textContent =
+        "QUESTION 0" + (currentQuestion + 1);
+
+    questionText.textContent = question.question;
+
+    optionsArea.innerHTML = "";
+
+    questionFeedback.style.display = "none";
+    questionFeedback.innerHTML = "";
+
+    selectionHint.textContent = "Choose one answer to continue.";
+
+    quizAction.textContent = "CHECK ANSWER →";
+    quizAction.disabled = true;
+
+    question.options.forEach(function(option, index) {
+
+        const label = document.createElement("label");
+        label.className = "quiz-option";
+
+        const radio = document.createElement("input");
+        radio.type = "radio";
+        radio.name = "quizAnswer";
+        radio.value = index;
+
+        const text = document.createElement("span");
+        text.textContent =
+            String.fromCharCode(65 + index) + ". " + option;
+
+        radio.addEventListener("change", function() {
+
+            if (hasCheckedAnswer) return;
+
+            selectedAnswer = index;
+
+            document.querySelectorAll(".quiz-option").forEach(function(item) {
+                item.classList.remove("selected");
+            });
+
+            label.classList.add("selected");
+
+            quizAction.disabled = false;
+            selectionHint.textContent = "Answer selected.";
+
+        });
+
+        label.appendChild(radio);
+        label.appendChild(text);
+
+        optionsArea.appendChild(label);
+
+    });
+
+}
+
+/* CHECK ANSWER AND MOVE TO NEXT QUESTION */
+
+quizAction.addEventListener("click", function() {
+
+    if (!hasCheckedAnswer) {
+
+        if (selectedAnswer === null) {
+            return;
+        }
+
+        hasCheckedAnswer = true;
+
+        const question = quizQuestions[currentQuestion];
+        const isCorrect = selectedAnswer === question.answer;
+
+        userAnswers[currentQuestion] = selectedAnswer;
+
+        if (isCorrect) {
+            score++;
+        }
+
+        if (isCorrect) {
+
+            questionFeedback.innerHTML =
+                "<strong>Correct! Well done!</strong><p>" +
+                question.explanation + "</p>";
+
+        } else {
+
+            questionFeedback.innerHTML =
+                "<strong>Not quite! The correct answer is " +
+                String.fromCharCode(65 + question.answer) +
+                ".</strong><p>" + question.explanation + "</p>";
+
+        }
+
+        questionFeedback.style.display = "block";
+
+        quizAction.textContent =
+            currentQuestion === 4 ? "VIEW RESULT →" : "NEXT QUESTION →";
+
+        selectionHint.textContent = "Answer checked!";
+
+    } else {
+
+        if (currentQuestion < quizQuestions.length - 1) {
+
+            currentQuestion++;
+            displayQuestion();
+
+        } else {
+
+            showQuizResult();
+
+        }
+
+    }
+
+});
+
+/* SHOW FINAL RESULT */
+
+function showQuizResult() {
+
+    quizBox.style.display = "none";
+    quizResult.style.display = "block";
+
+    document.getElementById("scoreText").textContent =
+        score + " / 5";
+
+    let message = "";
+
+    if (score === 5) {
+        message = "Excellent! You got all the answers correct!";
+    } else if (score >= 3) {
+        message = "Good job! You have a good understanding of the topic.";
+    } else {
+        message = "Keep learning! Review your notes and try again.";
+    }
+
+    document.getElementById("resultMessage").textContent = message;
+
+    let feedbackHTML = "<h3>Answer Review</h3>";
+
+    quizQuestions.forEach(function(question, index) {
+
+        const correct = userAnswers[index] === question.answer;
+
+        feedbackHTML +=
+            "<p><strong>Question " + (index + 1) + ": " +
+            (correct ? "Correct" : "Incorrect") +
+            "</strong><br>" +
+            "Correct answer: " +
+            String.fromCharCode(65 + question.answer) +
+            ". " + question.options[question.answer] +
+            "<br>" + question.explanation + "</p>";
+
+    });
+
+    document.getElementById("resultFeedback").innerHTML = feedbackHTML;
+
+    quizResult.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+}
+
+/* TRY AGAIN */
+
+document.getElementById("resetQuiz").addEventListener("click", function() {
+
+    currentQuestion = 0;
+    selectedAnswer = null;
+    score = 0;
+    hasCheckedAnswer = false;
+    userAnswers = [];
+
+    quizBox.style.display = "block";
+    quizResult.style.display = "none";
+
+    displayQuestion();
+
+    quizBox.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+});
+
+/* START QUIZ */
+
+displayQuestion();
+
+</script>
+
+</body>
+</html>

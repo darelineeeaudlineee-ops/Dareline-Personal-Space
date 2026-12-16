@@ -1,0 +1,1632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dareline's personal website">
+<title>Education | Dareline's Personal Space</title>
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--paper:#f7f2ec;
+--cream:#fffdf9;
+--sand:#e8ddd2;
+--taupe:#b9a89a;
+--brown:#59483e;
+--ink:#292521;
+--muted:#796e65;
+--line:#ded3c9;
+--accent:#80695b;
+--shadow:0 14px 40px rgba(65,48,37,.09)
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+margin:0;
+background:var(--paper);
+color:var(--ink);
+font-family:'DM Sans',Arial,sans-serif;
+font-size:15px;
+line-height:1.7
+}
+
+img{max-width:100%;display:block}
+a{color:inherit}
+
+.site-nav{
+min-height:72px;
+padding:12px clamp(18px,5vw,76px);
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:24px;
+background:rgba(255,253,249,.96);
+position:sticky;
+top:0;
+z-index:50;
+border-bottom:1px solid rgba(89,72,62,.12);
+backdrop-filter:blur(12px)
+}
+
+.brand{
+font-family:'Playfair Display',Georgia,serif;
+font-size:21px;
+line-height:1.05;
+text-decoration:none;
+color:var(--brown);
+white-space:nowrap
+}
+
+.brand span{display:block;font-size:17px}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:clamp(12px,2.4vw,32px)
+}
+
+.nav-links a{
+text-decoration:none;
+font-size:11px;
+font-weight:700;
+letter-spacing:1.1px;
+color:#62574f;
+padding:8px 0;
+border-bottom:1px solid transparent
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+border-color:var(--accent);
+color:var(--accent)
+}
+
+.container{width:min(1120px,88%);margin:auto}
+
+.eyebrow{
+font-size:10px;
+letter-spacing:2.5px;
+text-transform:uppercase;
+color:var(--accent);
+font-weight:700
+}
+
+.display{
+font-family:'Playfair Display',Georgia,serif;
+font-weight:500;
+letter-spacing:-1.5px;
+line-height:1.08;
+color:var(--brown)
+}
+
+h1.display{
+font-size:clamp(42px,6vw,76px);
+margin:14px 0 18px
+}
+
+h2.display{
+font-size:clamp(30px,4vw,45px);
+margin:0 0 12px
+}
+
+h3{
+font-family:'Playfair Display',Georgia,serif;
+font-weight:500;
+color:var(--brown);
+font-size:23px;
+margin:0 0 10px
+}
+
+.lead{
+font-family:'Playfair Display',Georgia,serif;
+font-size:19px;
+color:#69594e;
+line-height:1.55
+}
+
+.muted{color:var(--muted)}
+
+.section{padding:clamp(55px,8vw,100px) 0}
+
+.section-head{
+display:flex;
+align-items:end;
+justify-content:space-between;
+gap:24px;
+margin-bottom:32px
+}
+
+.section-head p{
+max-width:420px;
+margin:0;
+color:var(--muted)
+}
+
+.rule{
+height:1px;
+background:var(--line);
+margin:26px 0
+}
+
+.grid-2{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:36px
+}
+
+.grid-3{
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:22px
+}
+
+.grid-4{
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
+gap:16px
+}
+
+.panel{
+background:var(--cream);
+padding:clamp(22px,4vw,38px);
+box-shadow:var(--shadow)
+}
+
+.soft{background:#eee5dc}
+
+.about-layout{
+display:grid;
+grid-template-columns:.85fr 1.15fr;
+gap:60px;
+align-items:center
+}
+
+.about-image{
+height:440px;
+object-fit:cover;
+width:100%;
+box-shadow:18px 18px 0 var(--sand)
+}
+
+/* EDUCATION JOURNEY BACKGROUND */
+
+.banner{
+min-height:430px;
+display:flex;
+align-items:center;
+background-image:
+linear-gradient(90deg,rgba(29,25,22,.62),rgba(29,25,22,.12)),
+url("images/education-bg.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+position:relative;
+color:white
+}
+
+.banner .container{
+position:relative;
+z-index:1
+}
+
+.banner .display{
+color:white;
+max-width:560px
+}
+
+.banner p{max-width:440px;color:white}
+
+/* ACADEMIC BACKGROUND - BIGGER IMAGES */
+
+.timeline{
+border-left:1px solid #b6a397;
+margin:30px 0 0 12px;
+padding-left:30px
+}
+
+.timeline-item{
+display:grid;
+grid-template-columns:1fr 220px;
+gap:25px;
+align-items:center;
+position:relative;
+padding:0 0 40px
+}
+
+.timeline-item:before{
+content:'';
+position:absolute;
+width:10px;
+height:10px;
+background:var(--accent);
+border:3px solid var(--paper);
+border-radius:50%;
+left:-37px;
+top:6px
+}
+
+.timeline-item .date{
+font-size:10px;
+letter-spacing:1.5px;
+text-transform:uppercase;
+color:var(--accent);
+font-weight:700
+}
+
+.timeline-item p{
+margin:5px 0;
+color:var(--muted)
+}
+
+/* EDUCATION IMAGES - SHOW FULL IMAGE */
+
+.education-image{
+width:220px;
+height:170px;
+object-fit:contain;
+object-position:center;
+border:5px solid var(--cream);
+box-shadow:var(--shadow);
+background:var(--cream);
+border-radius:4px
+}
+
+/* MY GOALS JAR */
+
+.goals-intro{
+max-width:650px;
+color:var(--muted);
+margin-bottom:42px
+}
+
+.jar-grid{
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:28px;
+align-items:start
+}
+
+.jar-card{
+text-align:center;
+background:var(--cream);
+padding:30px 18px 28px;
+box-shadow:var(--shadow);
+border:1px solid rgba(89,72,62,.08);
+transition:transform .3s,box-shadow .3s;
+cursor:pointer
+}
+
+.jar-card:hover{
+transform:translateY(-7px);
+box-shadow:0 20px 45px rgba(65,48,37,.14)
+}
+
+.jar{
+width:150px;
+height:180px;
+margin:35px auto 20px;
+position:relative;
+border:3px solid #a58d7b;
+border-radius:25px 25px 35px 35px;
+background:linear-gradient(110deg,
+rgba(255,255,255,.75),
+rgba(232,221,210,.45),
+rgba(255,255,255,.6));
+box-shadow:
+inset 8px 0 15px rgba(255,255,255,.65),
+inset -8px 0 15px rgba(89,72,62,.08),
+0 12px 20px rgba(89,72,62,.10);
+overflow:visible;
+transition:transform .4s
+}
+
+.jar:before{
+content:'';
+position:absolute;
+width:110px;
+height:15px;
+border:3px solid #a58d7b;
+border-radius:8px;
+background:#d7c4b3;
+top:-17px;
+left:17px
+}
+
+.jar:after{
+content:'';
+position:absolute;
+width:42px;
+height:13px;
+background:#c4ad99;
+border-radius:3px;
+top:-28px;
+left:51px
+}
+
+.jar-glow{
+position:absolute;
+width:15px;
+height:100px;
+border-radius:20px;
+background:rgba(255,255,255,.6);
+top:28px;
+left:15px
+}
+
+.jar-label{
+position:absolute;
+left:50%;
+top:48%;
+transform:translate(-50%,-50%);
+width:110px;
+padding:10px 5px;
+background:#fffaf3;
+border:1px solid #d8c8b9;
+color:var(--brown);
+font-family:'Playfair Display',Georgia,serif;
+font-size:15px;
+line-height:1.3;
+box-shadow:0 3px 8px rgba(89,72,62,.08);
+z-index:2
+}
+
+.jar-paper{
+position:absolute;
+bottom:13px;
+width:27px;
+height:35px;
+background:#f6e6cb;
+border:1px solid #d9c6a8;
+border-radius:3px;
+transform:rotate(-12deg);
+left:35px
+}
+
+.jar-paper:nth-child(3){
+left:65px;
+transform:rotate(12deg);
+bottom:10px
+}
+
+.jar-paper:nth-child(4){
+left:91px;
+transform:rotate(-5deg);
+bottom:15px
+}
+
+.jar-card.opening .jar{
+animation:jarShake .5s ease
+}
+
+.jar-card.opening .jar:before{
+animation:lidOpen .6s ease forwards
+}
+
+.jar-card.opening .jar:after{
+animation:lidOpen .6s ease forwards
+}
+
+@keyframes jarShake{
+0%,100%{transform:rotate(0)}
+25%{transform:rotate(-4deg)}
+50%{transform:rotate(4deg)}
+75%{transform:rotate(-2deg)}
+}
+
+@keyframes lidOpen{
+to{transform:translate(15px,-22px) rotate(25deg)}
+}
+
+.jar-number{
+font-size:10px;
+letter-spacing:2px;
+color:var(--accent);
+font-weight:700
+}
+
+.jar-card h3{margin:8px 0}
+
+.jar-card p{
+font-size:13px;
+color:var(--muted);
+margin:0 0 18px
+}
+
+.jar-open-btn{
+background:var(--brown);
+color:white;
+border:1px solid var(--brown);
+padding:11px 22px;
+font-family:inherit;
+font-size:11px;
+letter-spacing:1px;
+text-transform:uppercase;
+cursor:pointer;
+transition:.25s
+}
+
+.jar-open-btn:hover{
+background:transparent;
+color:var(--brown)
+}
+
+/* GOALS DETAIL */
+
+.goal-detail{
+display:none;
+margin-top:42px;
+background:var(--cream);
+padding:clamp(24px,5vw,45px);
+box-shadow:var(--shadow);
+border:1px solid var(--line);
+animation:fadeIn .4s ease
+}
+
+.goal-detail.show{display:block}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(12px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.goal-detail-header{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+gap:20px;
+border-bottom:1px solid var(--line);
+padding-bottom:20px;
+margin-bottom:24px
+}
+
+.goal-detail-header p{
+color:var(--muted);
+margin:0
+}
+
+.close-goals{
+border:0;
+background:#eee5dc;
+color:var(--brown);
+width:35px;
+height:35px;
+font-size:22px;
+cursor:pointer;
+flex-shrink:0
+}
+
+.goal-list{
+list-style:none;
+padding:0;
+margin:0 0 25px
+}
+
+.goal-list li{
+display:flex;
+align-items:center;
+gap:12px;
+padding:14px 15px;
+margin-bottom:10px;
+background:#f6f0e9;
+border-left:3px solid var(--taupe);
+color:var(--brown);
+font-size:14px
+}
+
+.goal-list li:before{
+content:'♡';
+color:var(--accent);
+font-size:18px
+}
+
+.goal-list li.empty-goal{
+color:var(--muted);
+font-style:italic
+}
+
+.add-goal-title{
+font-family:'Playfair Display',Georgia,serif;
+font-size:20px;
+color:var(--brown);
+margin-bottom:12px
+}
+
+.add-goal-form{
+display:flex;
+gap:10px
+}
+
+.add-goal-form input{
+flex:1;
+min-width:0;
+padding:13px 15px;
+border:1px solid var(--line);
+background:#fff;
+font:inherit;
+outline:none
+}
+
+.add-goal-form input:focus{border-color:var(--accent)}
+
+.add-goal-form button{
+background:var(--brown);
+color:white;
+border:1px solid var(--brown);
+padding:12px 20px;
+font:inherit;
+font-size:12px;
+cursor:pointer
+}
+
+.add-goal-form button:hover{
+background:transparent;
+color:var(--brown)
+}
+
+.goal-hint{
+font-size:11px;
+color:var(--muted);
+margin-top:10px
+}
+
+/* INDUSTRIAL TRAINING */
+
+.industrial-section{
+padding:clamp(55px,8vw,100px) 0;
+background:var(--paper);
+color:var(--ink)
+}
+
+.industrial-section .display{
+color:var(--brown)
+}
+
+.industrial-section .lead{
+color:#69594e
+}
+
+.industrial-section p{
+color:var(--muted)
+}
+
+.industrial-section .eyebrow{
+color:var(--accent)
+}
+
+.industrial-section .about-image{
+height:440px;
+object-fit:cover;
+width:100%;
+box-shadow:18px 18px 0 var(--sand);
+border:0
+}
+
+/* SKILLS AND GALLERY */
+
+.stat-row{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px
+}
+
+.stat{
+padding:22px 12px;
+text-align:center;
+background:var(--cream);
+border:1px solid var(--line)
+}
+
+.stat strong{
+display:block;
+font-family:'Playfair Display',Georgia,serif;
+font-size:28px;
+color:var(--brown)
+}
+
+.stat span{
+font-size:10px;
+letter-spacing:1px;
+text-transform:uppercase;
+color:var(--muted)
+}
+
+/* SNAPSHOTS */
+
+.masonry{
+columns:3 220px;
+column-gap:18px
+}
+
+.masonry figure{
+break-inside:avoid;
+margin:0 0 18px;
+background:var(--cream);
+padding:9px;
+box-shadow:var(--shadow)
+}
+
+.masonry img{
+width:100%;
+height:auto;
+max-height:430px;
+object-fit:cover;
+cursor:zoom-in;
+transition:transform .3s
+}
+
+.masonry img:hover{
+transform:scale(1.02)
+}
+
+.masonry figcaption{
+padding:10px 4px 3px;
+font-family:'Playfair Display',Georgia,serif;
+color:var(--brown)
+}
+
+.notice{
+font-size:12px;
+color:var(--muted);
+background:#f0e8e0;
+padding:13px 16px;
+border-left:3px solid var(--accent)
+}
+
+/* PAGE NAVIGATION */
+
+.page-navigation{
+width:min(1120px,88%);
+margin:0 auto;
+padding:0 0 45px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:15px
+}
+
+.page-nav-btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+padding:12px 24px;
+border-radius:8px;
+text-decoration:none;
+font-size:11px;
+font-weight:700;
+letter-spacing:1px;
+transition:.25s
+}
+
+.back-btn{
+background:var(--sand);
+color:var(--brown);
+border:1px solid var(--sand)
+}
+
+.back-btn:hover{
+background:transparent;
+border-color:var(--brown)
+}
+
+.next-btn{
+background:var(--brown);
+color:var(--cream);
+border:1px solid var(--brown)
+}
+
+.next-btn:hover{
+background:transparent;
+color:var(--brown)
+}
+
+/* FOOTER */
+
+.site-footer{
+background:#dfd4ca;
+color:#5e5047;
+padding:35px 6%;
+text-align:center
+}
+
+.site-footer .brand{font-size:22px}
+
+.footer-links{
+display:flex;
+justify-content:center;
+gap:22px;
+flex-wrap:wrap;
+margin:18px 0
+}
+
+.footer-links a{
+text-decoration:none;
+font-size:11px;
+letter-spacing:1px;
+text-transform:uppercase
+}
+
+.site-footer p{
+margin:8px 0
+}
+
+.footer-ownership{
+font-size:12px;
+line-height:1.7;
+color:#69594e;
+max-width:600px;
+margin:15px auto 0 !important
+}
+
+.footer-updated{
+font-size:11px;
+color:#796e65;
+margin-top:8px !important
+}
+
+.back-top{
+position:fixed;
+right:22px;
+bottom:22px;
+width:42px;
+height:42px;
+background:var(--brown);
+color:white;
+text-decoration:none;
+display:grid;
+place-items:center;
+border-radius:50%;
+box-shadow:var(--shadow);
+z-index:20
+}
+
+/* LIGHTBOX */
+
+.lightbox{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(20,18,16,.92);
+z-index:100;
+align-items:center;
+justify-content:center;
+padding:30px
+}
+
+.lightbox.open{display:flex}
+
+.lightbox img{
+max-width:min(92vw,1100px);
+max-height:85vh;
+object-fit:contain
+}
+
+.lightbox button{
+position:absolute;
+top:18px;
+right:25px;
+background:none;
+border:0;
+color:white;
+font-size:36px;
+cursor:pointer
+}
+
+/* ALL FONT COLOURS - BLACK */
+
+body,
+body p,
+body li,
+body span,
+body label,
+body a,
+body button,
+body input,
+body textarea,
+body b,
+body strong,
+body figcaption,
+.site-nav a,
+.brand,
+.nav-links a,
+.display,
+h1,
+h2,
+h3,
+.lead,
+.eyebrow,
+.muted,
+.timeline-item .date,
+.timeline-item p,
+.jar-label,
+.jar-number,
+.jar-card h3,
+.jar-card p,
+.goal-detail,
+.goal-detail p,
+.goal-list li,
+.add-goal-title,
+.add-goal-form input,
+.goal-hint,
+.industrial-section p,
+.stat strong,
+.stat span,
+.masonry figcaption,
+.notice,
+.footer-links a,
+.site-footer,
+.site-footer p,
+.footer-ownership,
+.footer-updated,
+.photo-caption {
+color:#000000 !important;
+}
+
+/* KEEP WHITE TEXT ON DARK BACKGROUNDS */
+
+.banner .display,
+.banner p,
+.jar-open-btn,
+.add-goal-form button,
+.next-btn,
+.back-top,
+.lightbox button {
+color:#ffffff !important;
+}
+
+/* HOVER TEXT */
+
+.jar-open-btn:hover,
+.add-goal-form button:hover,
+.next-btn:hover,
+.back-btn:hover {
+color:#000000 !important;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:760px){
+
+.site-nav{
+flex-wrap:wrap;
+justify-content:space-between;
+align-items:center;
+gap:12px;
+padding:12px 16px
+}
+
+.brand{text-align:left;font-size:18px}
+.brand span{font-size:14px}
+
+.nav-links{
+display:flex;
+width:auto;
+max-width:66%;
+flex-wrap:wrap;
+justify-content:flex-end;
+align-items:center;
+gap:4px 13px;
+padding:0
+}
+
+.nav-links a{
+width:auto;
+padding:5px 0;
+font-size:9px;
+white-space:nowrap
+}
+
+.banner{min-height:360px}
+
+.about-layout,.grid-2{
+grid-template-columns:1fr;
+gap:28px
+}
+
+.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+.section-head{display:block}
+.section-head p{margin-top:12px}
+
+.stat-row{grid-template-columns:repeat(2,1fr)}
+.about-image{height:340px}
+
+.jar-grid{
+grid-template-columns:1fr;
+max-width:420px;
+margin:auto
+}
+
+.jar-card{padding:25px}
+
+.industrial-section .about-image{height:340px}
+}
+
+/* TABLET AND PHONE IMAGE SIZE */
+
+@media(max-width:600px){
+
+.timeline-item{
+grid-template-columns:1fr 140px;
+gap:12px
+}
+
+.education-image{
+width:140px;
+height:125px
+}
+
+}
+
+/* SMALL PHONE IMAGE SIZE */
+
+@media(max-width:460px){
+
+.grid-3{grid-template-columns:1fr}
+
+.add-goal-form{flex-direction:column}
+.add-goal-form button{width:100%}
+
+.goal-detail-header{gap:10px}
+
+.timeline-item{
+grid-template-columns:1fr 110px;
+gap:10px
+}
+
+.education-image{
+width:110px;
+height:100px
+}
+}
+</style>
+</head>
+
+<body id="top">
+
+<header class="site-nav">
+
+<a class="brand" href="HOMEPAGE.HTML">
+Dareline's<span>Personal Space</span>
+</a>
+
+<nav class="nav-links" id="navLinks">
+<a href="HOMEPAGE.HTML">HOME</a>
+<a href="EDUCATION.HTML" class="active">EDUCATION</a>
+<a href="FAMILY.HTML">FAMILY</a>
+<a href="CONTACT.HTML">CONTACT ME</a>
+</nav>
+
+</header>
+
+<main>
+
+<!-- EDUCATION BANNER -->
+
+<section class="banner">
+<div class="container">
+
+<h1 class="display">My Education<br>Journey</h1>
+
+<p class="lead">Learn today, lead tomorrow.</p>
+
+</div>
+</section>
+
+
+<!-- ACADEMIC BACKGROUND -->
+
+<section class="section">
+<div class="container">
+
+<div class="eyebrow">WHERE IT BEGAN</div>
+
+<h2 class="display">Academic background</h2>
+
+<p class="muted">
+Every stage of my education has been a meaningful part
+of my journey. Here are the places where I learned,
+grew and created beautiful memories.
+</p>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<div>
+<div class="date">2012 - 2018</div>
+<h3>Primary School</h3>
+<p>Sk St Teresa, Serian, Sarawak</p>
+</div>
+
+<img class="education-image"
+src="images/primary-school.jpg"
+alt="My primary school">
+</div>
+
+<div class="timeline-item">
+<div>
+<div class="date">2018 - 2023</div>
+<h3>Secondary School</h3>
+<p>SMK Tebakang, Serian, Sarawak</p>
+</div>
+
+<img class="education-image"
+src="images/secondary-school.jpg"
+alt="My secondary school">
+</div>
+
+<div class="timeline-item">
+<div>
+<div class="date">2024- PRESENT</div>
+<h3>Universiti Teknologi Mara Kampus Samarahan </h3>
+<p>Diploma In Information Management</p>
+<p>I am currently final year student</p>
+</div>
+
+<img class="education-image"
+src="images/university.jpg"
+alt="My university">
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- MY GOALS JAR -->
+
+<section class="section soft" id="my-goals">
+<div class="container">
+
+<div class="section-head">
+<div>
+<div class="eyebrow">DREAMS, PLANS & LITTLE WISHES</div>
+<h2 class="display">My Goals Jar ♡</h2>
+</div>
+
+<p>
+Every dream begins with a little hope. These jars hold
+the goals I wish to achieve, the things I want to
+experience and the future I dream of creating.
+</p>
+</div>
+
+<p class="goals-intro">
+Click on any jar to open it and discover the little notes inside.
+You can also add your own goals and keep them as reminders
+of what you are working towards.
+</p>
+
+<div class="jar-grid">
+
+<div class="jar-card" data-jar="short">
+<div class="jar-number">01 / LITTLE STEPS</div>
+<div class="jar">
+<div class="jar-glow"></div>
+<div class="jar-paper"></div>
+<div class="jar-paper"></div>
+<div class="jar-paper"></div>
+<div class="jar-label">Short-Term<br>Goals ♡</div>
+</div>
+<h3>Short-Term Goals</h3>
+<p>Small steps that bring me closer to my dreams.</p>
+<button class="jar-open-btn" type="button">Open My Jar</button>
+</div>
+
+<div class="jar-card" data-jar="long">
+<div class="jar-number">02 / BIGGER DREAMS</div>
+<div class="jar">
+<div class="jar-glow"></div>
+<div class="jar-paper"></div>
+<div class="jar-paper"></div>
+<div class="jar-paper"></div>
+<div class="jar-label">Long-Term<br>Goals ♡</div>
+</div>
+<h3>Long-Term Goals</h3>
+<p>The bigger achievements I hope to accomplish.</p>
+<button class="jar-open-btn" type="button">Open My Jar</button>
+</div>
+
+<div class="jar-card" data-jar="dream">
+<div class="jar-number">03 / MY FUTURE</div>
+<div class="jar">
+<div class="jar-glow"></div>
+<div class="jar-paper"></div>
+<div class="jar-paper"></div>
+<div class="jar-paper"></div>
+<div class="jar-label">My Dream<br>Life ♡</div>
+</div>
+<h3>My Dream Life</h3>
+<p>A collection of wishes for the life I want to live.</p>
+<button class="jar-open-btn" type="button">Open My Jar</button>
+</div>
+
+</div>
+
+<div class="goal-detail" id="goalDetail">
+
+<div class="goal-detail-header">
+<div>
+<div class="eyebrow">A LITTLE NOTE FROM MY JAR</div>
+<h2 class="display" id="goalTitle">My Goals</h2>
+<p id="goalDescription">My little reminders and dreams.</p>
+</div>
+
+<button class="close-goals" id="closeGoals" type="button" aria-label="Close jar">
+&times;
+</button>
+</div>
+
+<ul class="goal-list" id="goalList"></ul>
+
+<div class="add-goal-title">Add a little goal ♡</div>
+
+<form class="add-goal-form" id="goalForm">
+<input
+type="text"
+id="goalInput"
+placeholder="Write a goal or a little dream..."
+maxlength="120"
+required
+>
+<button type="submit">Add My Note +</button>
+</form>
+
+<p class="goal-hint">
+Your added notes will be saved in this browser using local storage.
+</p>
+
+</div>
+</div>
+</section>
+
+
+<!-- INDUSTRIAL TRAINING -->
+
+<section class="industrial-section">
+<div class="container about-layout">
+
+<div>
+<img class="about-image"
+src="images/industrial-training.jpg"
+alt="Industrial training environment">
+</div>
+
+<div>
+<div class="eyebrow">REAL-WORLD EXPERIENCE</div>
+
+<h2 class="display">Industrial training</h2>
+
+<p class="lead">Learning beyond the classroom.</p>
+
+<p><b>Organisation:</b> [Company / organisation name]</p>
+<p><b>Department:</b> [Department name]</p>
+<p><b>Duration:</b> [Start date – end date]</p>
+
+<p>
+[Write about your duties, skills gained, projects and
+what the experience taught you. Add photographs of
+your actual workplace in the gallery below.]
+</p>
+
+<p class="notice">
+Remember to replace this sample text with your real
+industrial training details.
+</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- SKILLS AND INTERESTS -->
+
+<section class="section soft">
+<div class="container">
+
+<div class="section-head">
+<div>
+<div class="eyebrow">WHAT I'M DEVELOPING</div>
+<h2 class="display">Skills & interests</h2>
+</div>
+
+<p>
+Choose skills that genuinely describe you.
+The bars are visual examples and can be adjusted.
+</p>
+</div>
+
+<div class="grid-2">
+
+<div class="panel">
+
+<p>Communication</p>
+<div class="w3-light-grey">
+<div class="w3-container" style="width:80%;background:#80695b;color:white">80%</div>
+</div>
+
+<p>Organisation</p>
+<div class="w3-light-grey">
+<div class="w3-container" style="width:85%;background:#80695b;color:white">85%</div>
+</div>
+
+<p>Digital skills</p>
+<div class="w3-light-grey">
+<div class="w3-container" style="width:75%;background:#80695b;color:white">75%</div>
+</div>
+
+<p>Teamwork</p>
+<div class="w3-light-grey">
+<div class="w3-container" style="width:90%;background:#80695b;color:white">90%</div>
+</div>
+
+</div>
+
+<div class="panel">
+<h3>What I want to learn next</h3>
+
+<p class="muted">
+[Add software, technical abilities, languages or
+professional skills you want to improve.]
+</p>
+
+<div class="rule"></div>
+
+<p class="lead">
+“Education is not just about what we know,
+but how we continue to grow.”
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- A FEW SNAPSHOTS -->
+
+<section class="section">
+<div class="container">
+
+<div class="section-head">
+<div>
+<div class="eyebrow">CAMPUS & WORK MEMORIES</div>
+<h2 class="display">A few snapshots</h2>
+</div>
+
+<p>
+A little collection of my favourite memories.
+Click any photograph to enlarge it.
+</p>
+</div>
+
+<div class="masonry">
+
+<figure>
+<img
+src="images/snapshot-1.jpg"
+alt="My first personal memory"
+>
+<figcaption>Farewell Lunch With DBNA</figcaption>
+</figure>
+
+<figure>
+<img
+src="images/snapshot-2.jpg"
+alt="My second personal memory"
+>
+<figcaption>Farewell Lunch With DBNA</figcaption>
+</figure>
+
+<figure>
+<img
+src="images/snapshot-3.jpg"
+alt="My third personal memory"
+>
+<figcaption>Assisting in Organise Event With DBNA</figcaption>
+</figure>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- BACK AND NEXT BUTTONS -->
+
+<div class="page-navigation">
+
+<a href="HOMEPAGE.HTML" class="page-nav-btn back-btn">
+<span>←</span> BACK
+</a>
+
+<a href="FAMILY.HTML" class="page-nav-btn next-btn">
+NEXT <span>→</span>
+</a>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+<a class="brand" href="HOMEPAGE.HTML">
+Dareline's Personal Space
+</a>
+
+<div class="footer-links">
+<a href="HOMEPAGE.HTML">Home</a>
+<a href="EDUCATION.HTML">Education</a>
+<a href="FAMILY.HTML">Family</a>
+<a href="CONTACT.HTML">Contact Me</a>
+</div>
+
+<p>© 2026 Dareline. All rights reserved.</p>
+
+<p class="footer-ownership">
+This personal website is created and owned by Dareline
+for academic purposes.
+</p>
+
+<p class="footer-updated">
+Last updated: November 2026
+</p>
+
+<p class="photo-caption">
+MY LIFE · MY JOURNEY · MY MEMORIES
+</p>
+
+</footer>
+
+
+<a class="back-top" href="#top" aria-label="Back to top">↑</a>
+
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+
+<button aria-label="Close image">×</button>
+
+<img id="lightboxImage" src="" alt="Expanded gallery image">
+
+</div>
+
+
+<script>
+
+/* IMAGE LIGHTBOX */
+
+document.querySelectorAll('.masonry img').forEach(function(img){
+
+img.addEventListener('click',function(){
+
+document.getElementById('lightboxImage').src=this.src;
+
+document.getElementById('lightbox').classList.add('open');
+
+});
+
+});
+
+function closeLightbox(e){
+
+if(e.target.id==='lightbox'||e.target.tagName==='BUTTON'){
+
+document.getElementById('lightbox').classList.remove('open');
+
+}
+
+}
+
+
+/* MY GOALS JAR */
+
+var defaultGoals={
+
+short:[
+"Complete my assignments on time.",
+"Improve my daily study routine.",
+"Learn something new every day."
+],
+
+long:[
+"Graduate successfully from university.",
+"Build a successful career.",
+"Become financially independent."
+],
+
+dream:[
+"Travel to places I have always dreamed of.",
+"Have a comfortable and happy life.",
+"Make my family proud.",
+"Create beautiful memories with my loved ones."
+]
+
+};
+
+
+var jarInformation={
+
+short:{
+title:"Short-Term Goals ♡",
+description:"Little steps and small achievements I want to accomplish soon."
+},
+
+long:{
+title:"Long-Term Goals ♡",
+description:"The bigger milestones I hope to achieve in my future."
+},
+
+dream:{
+title:"My Dream Life ♡",
+description:"My wishes, hopes and dreams for the life I want to create."
+}
+
+};
+
+
+function getSavedGoals(){
+
+var saved=localStorage.getItem('darelineGoals');
+
+if(saved){
+
+try{
+
+var parsed=JSON.parse(saved);
+
+if(
+parsed.short &&
+parsed.long &&
+parsed.dream &&
+Array.isArray(parsed.short) &&
+Array.isArray(parsed.long) &&
+Array.isArray(parsed.dream)
+){
+return parsed;
+}
+
+}catch(error){
+
+return JSON.parse(JSON.stringify(defaultGoals));
+
+}
+
+}
+
+return JSON.parse(JSON.stringify(defaultGoals));
+
+}
+
+
+var myGoals=getSavedGoals();
+
+var currentJar='short';
+
+var goalDetail=document.getElementById('goalDetail');
+
+var goalTitle=document.getElementById('goalTitle');
+
+var goalDescription=document.getElementById('goalDescription');
+
+var goalList=document.getElementById('goalList');
+
+var goalInput=document.getElementById('goalInput');
+
+
+function displayGoals(jarType){
+
+currentJar=jarType;
+
+goalTitle.textContent=jarInformation[jarType].title;
+
+goalDescription.textContent=jarInformation[jarType].description;
+
+goalList.innerHTML='';
+
+if(myGoals[jarType].length===0){
+
+var emptyItem=document.createElement('li');
+
+emptyItem.className='empty-goal';
+
+emptyItem.textContent='Your jar is waiting for a new little dream...';
+
+goalList.appendChild(emptyItem);
+
+}else{
+
+myGoals[jarType].forEach(function(goal){
+
+var item=document.createElement('li');
+
+item.textContent=goal;
+
+goalList.appendChild(item);
+
+});
+
+}
+
+goalDetail.classList.add('show');
+
+goalDetail.scrollIntoView({
+behavior:'smooth',
+block:'center'
+});
+
+}
+
+
+// OPEN SELECTED JAR
+
+document.querySelectorAll('.jar-card').forEach(function(card){
+
+card.addEventListener('click',function(){
+
+var jarType=this.getAttribute('data-jar');
+
+document.querySelectorAll('.jar-card').forEach(function(otherCard){
+
+otherCard.classList.remove('opening');
+
+});
+
+this.classList.remove('opening');
+
+void this.offsetWidth;
+
+this.classList.add('opening');
+
+displayGoals(jarType);
+
+});
+
+});
+
+
+// CLOSE JAR
+
+document.getElementById('closeGoals').addEventListener('click',function(){
+
+goalDetail.classList.remove('show');
+
+});
+
+
+// ADD A NEW NOTE
+
+document.getElementById('goalForm').addEventListener('submit',function(e){
+
+e.preventDefault();
+
+var newGoal=goalInput.value.trim();
+
+if(newGoal===''){
+return;
+}
+
+myGoals[currentJar].push(newGoal);
+
+localStorage.setItem('darelineGoals',JSON.stringify(myGoals));
+
+displayGoals(currentJar);
+
+goalInput.value='';
+
+});
+
+</script>
+
+</body>
+</html>
